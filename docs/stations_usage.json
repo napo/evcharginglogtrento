@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-11-28T10:46:30.957176+00:00",
+  "generated_at": "2026-11-29T10:53:12.863661+00:00",
   "nota": "Le durate delle sessioni sono una stima per difetto, vincolata alla cadenza di polling: la ricarica reale può essere iniziata/finita in un punto qualsiasi tra due rilevazioni consecutive. L'energia (kWh) è una stima ulteriore (durata × potenza nominale del connettore), non una lettura reale: probabile sovrastima, specie sulla ricarica rapida DC.",
   "city": {
-    "n_osservazioni": 568624,
+    "n_osservazioni": 570924,
     "n_colonnine_usage_observable": 100,
-    "days_collected": 117,
+    "days_collected": 118,
     "profilo_orario": [
       {
         "ora": 0,
@@ -40,7 +40,7 @@
       },
       {
         "ora": 8,
-        "quota_charging": 14.2
+        "quota_charging": 14.0
       },
       {
         "ora": 9,
@@ -80,7 +80,7 @@
       },
       {
         "ora": 18,
-        "quota_charging": 11.2
+        "quota_charging": 11.1
       },
       {
         "ora": 19,
@@ -107,7 +107,7 @@
       "giorno": "sabato",
       "quota_charging": 13.2
     },
-    "n_sessioni": 14401,
+    "n_sessioni": 14439,
     "durata_media_minuti": 27.8,
     "giorno_record": {
       "data": "2026-08-08",
@@ -115,25 +115,25 @@
     },
     "n_sessioni_in_corso": 14,
     "energia": {
-      "totale_kwh_stimato": 573022.02,
-      "ultima_ora_kwh": 325.08,
-      "ultime_24h_kwh": 847.71,
-      "ultimi_7_giorni_kwh": 5953.71,
-      "ultimi_30_giorni_kwh": 27706.77,
-      "oggi_kwh": 325.08
+      "totale_kwh_stimato": 574574.68,
+      "ultima_ora_kwh": 110.86,
+      "ultime_24h_kwh": 1877.74,
+      "ultimi_7_giorni_kwh": 6557.78,
+      "ultimi_30_giorni_kwh": 28489.71,
+      "oggi_kwh": 110.86
     },
     "veicoli_serviti": {
-      "ultima_ora": 11,
-      "ultime_24h": 29,
-      "ultimi_7_giorni": 255,
-      "ultimi_30_giorni": 1451
+      "ultima_ora": 4,
+      "ultime_24h": 49,
+      "ultimi_7_giorni": 263,
+      "ultimi_30_giorni": 1443
     },
     "colonnina_top": {
       "id_evse": "IT*IOY*E421703",
       "indirizzo": "Via Ezio Maccani 157",
       "cpo": "IONITY GMBH",
-      "n_sessioni": 422,
-      "energia_totale_kwh_stimata": 38626.94,
+      "n_sessioni": 423,
+      "energia_totale_kwh_stimata": 38776.95,
       "lat": 46.08704,
       "lon": 11.1111
     },
@@ -143,84 +143,84 @@
         "n_colonnine": 16,
         "n_sessioni": 3639,
         "energia_totale_kwh_stimata": 140943.66,
-        "media_sessioni_giornaliere": 31.1
+        "media_sessioni_giornaliere": 30.84
       },
       {
         "cpo": "BEC",
         "n_colonnine": 34,
-        "n_sessioni": 3251,
-        "energia_totale_kwh_stimata": 57224.96,
-        "media_sessioni_giornaliere": 27.79
+        "n_sessioni": 3270,
+        "energia_totale_kwh_stimata": 57710.84,
+        "media_sessioni_giornaliere": 27.71
       },
       {
         "cpo": "IONITY GMBH",
         "n_colonnine": 6,
-        "n_sessioni": 2327,
-        "energia_totale_kwh_stimata": 174798.88,
-        "media_sessioni_giornaliere": 19.89
+        "n_sessioni": 2329,
+        "energia_totale_kwh_stimata": 175217.32,
+        "media_sessioni_giornaliere": 19.74
       },
       {
         "cpo": "ENEL X WAY ITALIA SRL",
         "n_colonnine": 9,
-        "n_sessioni": 1305,
-        "energia_totale_kwh_stimata": 14066.22,
-        "media_sessioni_giornaliere": 11.15
+        "n_sessioni": 1311,
+        "energia_totale_kwh_stimata": 14135.91,
+        "media_sessioni_giornaliere": 11.11
       },
       {
         "cpo": "Electra Italia s.r.l.",
         "n_colonnine": 6,
-        "n_sessioni": 1191,
-        "energia_totale_kwh_stimata": 113395.13,
-        "media_sessioni_giornaliere": 10.18
+        "n_sessioni": 1197,
+        "energia_totale_kwh_stimata": 113908.72,
+        "media_sessioni_giornaliere": 10.14
       },
       {
         "cpo": "Plenitude On The Road S.r.l.",
         "n_colonnine": 6,
-        "n_sessioni": 678,
-        "energia_totale_kwh_stimata": 15412.94,
-        "media_sessioni_giornaliere": 5.79
+        "n_sessioni": 679,
+        "energia_totale_kwh_stimata": 15431.7,
+        "media_sessioni_giornaliere": 5.75
       },
       {
         "cpo": "Go Electric Stations SRLS",
         "n_colonnine": 6,
-        "n_sessioni": 592,
-        "energia_totale_kwh_stimata": 6865.87,
-        "media_sessioni_giornaliere": 5.06
+        "n_sessioni": 594,
+        "energia_totale_kwh_stimata": 6891.44,
+        "media_sessioni_giornaliere": 5.03
       },
       {
         "cpo": "EMOBITALY S.r.l.",
         "n_colonnine": 2,
-        "n_sessioni": 376,
-        "energia_totale_kwh_stimata": 4698.37,
-        "media_sessioni_giornaliere": 3.21
+        "n_sessioni": 377,
+        "energia_totale_kwh_stimata": 4700.25,
+        "media_sessioni_giornaliere": 3.19
       },
       {
         "cpo": "ENX",
         "n_colonnine": 3,
-        "n_sessioni": 306,
-        "energia_totale_kwh_stimata": 7075.38,
-        "media_sessioni_giornaliere": 2.62
+        "n_sessioni": 307,
+        "energia_totale_kwh_stimata": 7094.23,
+        "media_sessioni_giornaliere": 2.6
       },
       {
         "cpo": "Atlante S.r.l",
         "n_colonnine": 4,
         "n_sessioni": 302,
         "energia_totale_kwh_stimata": 12250.23,
-        "media_sessioni_giornaliere": 2.58
+        "media_sessioni_giornaliere": 2.56
       },
       {
         "cpo": "EWIVA SRL",
         "n_colonnine": 2,
         "n_sessioni": 286,
         "energia_totale_kwh_stimata": 11491.45,
-        "media_sessioni_giornaliere": 2.44
+        "media_sessioni_giornaliere": 2.42
       },
       {
         "cpo": "IPLANET SPA",
         "n_colonnine": 2,
         "n_sessioni": 116,
         "energia_totale_kwh_stimata": 13749.74,
-        "media_sessioni_giornaliere": 0.99
+        "media_sessioni_giornaliere": 0.98
       },
       {
         "cpo": "TheF Charging S.r.l.",
@@ -233,7 +233,7 @@
   },
   "stazioni": {
     "IT*ATE*E00271*1": {
-      "n_osservazioni": 5714,
+      "n_osservazioni": 5737,
       "profilo_orario": [
         {
           "ora": 0,
@@ -269,7 +269,7 @@
         },
         {
           "ora": 8,
-          "quota_charging": 3.2
+          "quota_charging": 3.1
         },
         {
           "ora": 9,
@@ -309,11 +309,11 @@
         },
         {
           "ora": 18,
-          "quota_charging": 7.1
+          "quota_charging": 6.9
         },
         {
           "ora": 19,
-          "quota_charging": 3.1
+          "quota_charging": 3.0
         },
         {
           "ora": 20,
@@ -334,7 +334,7 @@
       ],
       "giorno_settimana_piu_usato": {
         "giorno": "sabato",
-        "quota_charging": 13.0
+        "quota_charging": 12.9
       },
       "n_sessioni": 43,
       "durata_media_minuti": 46.7,
@@ -357,7 +357,7 @@
       "lon": 11.065753
     },
     "IT*ATE*E00271*2": {
-      "n_osservazioni": 5714,
+      "n_osservazioni": 5737,
       "profilo_orario": [
         {
           "ora": 0,
@@ -393,11 +393,11 @@
         },
         {
           "ora": 8,
-          "quota_charging": 9.1
+          "quota_charging": 8.9
         },
         {
           "ora": 9,
-          "quota_charging": 8.7
+          "quota_charging": 8.6
         },
         {
           "ora": 10,
@@ -433,11 +433,11 @@
         },
         {
           "ora": 18,
-          "quota_charging": 6.1
+          "quota_charging": 5.9
         },
         {
           "ora": 19,
-          "quota_charging": 7.5
+          "quota_charging": 7.4
         },
         {
           "ora": 20,
@@ -458,7 +458,7 @@
       ],
       "giorno_settimana_piu_usato": {
         "giorno": "sabato",
-        "quota_charging": 11.0
+        "quota_charging": 10.9
       },
       "n_sessioni": 85,
       "durata_media_minuti": 35.4,
@@ -481,11 +481,11 @@
       "lon": 11.065753
     },
     "IT*ATE*E00273*1": {
-      "n_osservazioni": 5714,
+      "n_osservazioni": 5737,
       "profilo_orario": [
         {
           "ora": 0,
-          "quota_charging": 5.6
+          "quota_charging": 5.5
         },
         {
           "ora": 1,
@@ -517,11 +517,11 @@
         },
         {
           "ora": 8,
-          "quota_charging": 12.7
+          "quota_charging": 12.4
         },
         {
           "ora": 9,
-          "quota_charging": 9.0
+          "quota_charging": 8.9
         },
         {
           "ora": 10,
@@ -557,7 +557,7 @@
         },
         {
           "ora": 18,
-          "quota_charging": 8.4
+          "quota_charging": 8.1
         },
         {
           "ora": 19,
@@ -596,7 +596,7 @@
       "veicoli_serviti": {
         "ultima_ora": 0,
         "ultime_24h": 0,
-        "ultimi_7_giorni": 1,
+        "ultimi_7_giorni": 0,
         "ultimi_30_giorni": 3
       },
       "indirizzo": "Strada di Cadine 13",
@@ -605,11 +605,11 @@
       "lon": 11.065753
     },
     "IT*ATE*E00273*2": {
-      "n_osservazioni": 5714,
+      "n_osservazioni": 5737,
       "profilo_orario": [
         {
           "ora": 0,
-          "quota_charging": 11.8
+          "quota_charging": 11.7
         },
         {
           "ora": 1,
@@ -641,11 +641,11 @@
         },
         {
           "ora": 8,
-          "quota_charging": 9.1
+          "quota_charging": 8.9
         },
         {
           "ora": 9,
-          "quota_charging": 12.6
+          "quota_charging": 12.4
         },
         {
           "ora": 10,
@@ -681,7 +681,7 @@
         },
         {
           "ora": 18,
-          "quota_charging": 9.3
+          "quota_charging": 9.1
         },
         {
           "ora": 19,
@@ -729,7 +729,7 @@
       "lon": 11.065753
     },
     "IT*ELC*EKLF6": {
-      "n_osservazioni": 5714,
+      "n_osservazioni": 5737,
       "profilo_orario": [
         {
           "ora": 0,
@@ -765,15 +765,15 @@
         },
         {
           "ora": 8,
-          "quota_charging": 15.0
+          "quota_charging": 14.7
         },
         {
           "ora": 9,
-          "quota_charging": 11.1
+          "quota_charging": 10.9
         },
         {
           "ora": 10,
-          "quota_charging": 17.3
+          "quota_charging": 17.2
         },
         {
           "ora": 11,
@@ -805,11 +805,11 @@
         },
         {
           "ora": 18,
-          "quota_charging": 8.4
+          "quota_charging": 8.1
         },
         {
           "ora": 19,
-          "quota_charging": 11.9
+          "quota_charging": 11.8
         },
         {
           "ora": 20,
@@ -830,34 +830,30 @@
       ],
       "giorno_settimana_piu_usato": {
         "giorno": "sabato",
-        "quota_charging": 14.6
+        "quota_charging": 14.4
       },
-      "n_sessioni": 141,
-      "durata_media_minuti": 26.7,
+      "n_sessioni": 142,
+      "durata_media_minuti": 26.6,
       "giorno_record": {
         "data": "2026-08-07",
         "minuti_ricarica_totali": 381.7
       },
       "ultimo_uso": "2026-11-28T10:41:11+00:00",
-      "energia_totale_kwh_stimata": 13879.35,
-      "energia_oggi_kwh": 25.75,
+      "energia_totale_kwh_stimata": 13956.43,
+      "energia_oggi_kwh": null,
       "veicoli_serviti": {
-        "ultima_ora": 1,
-        "ultime_24h": 1,
-        "ultimi_7_giorni": 2,
-        "ultimi_30_giorni": 16
+        "ultima_ora": 0,
+        "ultime_24h": 2,
+        "ultimi_7_giorni": 3,
+        "ultimi_30_giorni": 17
       },
       "indirizzo": "Via Ragazzi del 99",
       "cpo": "Electra Italia s.r.l.",
       "lat": 46.034485,
-      "lon": 11.127442,
-      "sessione_in_corso": {
-        "da": "2026-11-28T10:25:46+00:00",
-        "minuti_finora": 15.4
-      }
+      "lon": 11.127442
     },
     "IT*ELC*EKNQE": {
-      "n_osservazioni": 5714,
+      "n_osservazioni": 5737,
       "profilo_orario": [
         {
           "ora": 0,
@@ -893,15 +889,15 @@
         },
         {
           "ora": 8,
-          "quota_charging": 11.4
+          "quota_charging": 11.1
         },
         {
           "ora": 9,
-          "quota_charging": 18.3
+          "quota_charging": 18.0
         },
         {
           "ora": 10,
-          "quota_charging": 18.4
+          "quota_charging": 18.2
         },
         {
           "ora": 11,
@@ -933,11 +929,11 @@
         },
         {
           "ora": 18,
-          "quota_charging": 15.8
+          "quota_charging": 15.3
         },
         {
           "ora": 19,
-          "quota_charging": 10.2
+          "quota_charging": 10.1
         },
         {
           "ora": 20,
@@ -958,7 +954,7 @@
       ],
       "giorno_settimana_piu_usato": {
         "giorno": "sabato",
-        "quota_charging": 25.3
+        "quota_charging": 25.0
       },
       "n_sessioni": 238,
       "durata_media_minuti": 22.7,
@@ -968,11 +964,11 @@
       },
       "ultimo_uso": "2026-11-28T10:30:55+00:00",
       "energia_totale_kwh_stimata": 20664.67,
-      "energia_oggi_kwh": 77.17,
+      "energia_oggi_kwh": null,
       "veicoli_serviti": {
-        "ultima_ora": 2,
-        "ultime_24h": 3,
-        "ultimi_7_giorni": 7,
+        "ultima_ora": 0,
+        "ultime_24h": 2,
+        "ultimi_7_giorni": 5,
         "ultimi_30_giorni": 8
       },
       "indirizzo": "Via Ragazzi del 99",
@@ -981,11 +977,11 @@
       "lon": 11.127442
     },
     "IT*ELC*EXCGE": {
-      "n_osservazioni": 5714,
+      "n_osservazioni": 5737,
       "profilo_orario": [
         {
           "ora": 0,
-          "quota_charging": 5.6
+          "quota_charging": 5.5
         },
         {
           "ora": 1,
@@ -1017,15 +1013,15 @@
         },
         {
           "ora": 8,
-          "quota_charging": 17.7
+          "quota_charging": 17.3
         },
         {
           "ora": 9,
-          "quota_charging": 24.0
+          "quota_charging": 23.7
         },
         {
           "ora": 10,
-          "quota_charging": 17.0
+          "quota_charging": 17.8
         },
         {
           "ora": 11,
@@ -1057,7 +1053,7 @@
         },
         {
           "ora": 18,
-          "quota_charging": 5.8
+          "quota_charging": 5.6
         },
         {
           "ora": 19,
@@ -1082,34 +1078,30 @@
       ],
       "giorno_settimana_piu_usato": {
         "giorno": "sabato",
-        "quota_charging": 15.8
+        "quota_charging": 15.9
       },
-      "n_sessioni": 192,
+      "n_sessioni": 193,
       "durata_media_minuti": 24.2,
       "giorno_record": {
         "data": "2026-08-26",
         "minuti_ricarica_totali": 214.3
       },
-      "ultimo_uso": "2026-11-28T10:41:11+00:00",
-      "energia_totale_kwh_stimata": 18299.33,
-      "energia_oggi_kwh": 102.83,
+      "ultimo_uso": "2026-11-28T10:56:37+00:00",
+      "energia_totale_kwh_stimata": 18376.5,
+      "energia_oggi_kwh": null,
       "veicoli_serviti": {
-        "ultima_ora": 1,
-        "ultime_24h": 1,
-        "ultimi_7_giorni": 2,
-        "ultimi_30_giorni": 6
+        "ultima_ora": 0,
+        "ultime_24h": 2,
+        "ultimi_7_giorni": 3,
+        "ultimi_30_giorni": 7
       },
       "indirizzo": "Via Ragazzi del 99",
       "cpo": "Electra Italia s.r.l.",
       "lat": 46.034485,
-      "lon": 11.127442,
-      "sessione_in_corso": {
-        "da": "2026-11-28T10:41:11+00:00",
-        "minuti_finora": 0.0
-      }
+      "lon": 11.127442
     },
     "IT*ELC*EYB5B": {
-      "n_osservazioni": 5714,
+      "n_osservazioni": 5737,
       "profilo_orario": [
         {
           "ora": 0,
@@ -1145,15 +1137,15 @@
         },
         {
           "ora": 8,
-          "quota_charging": 12.3
+          "quota_charging": 12.0
         },
         {
           "ora": 9,
-          "quota_charging": 13.2
+          "quota_charging": 13.3
         },
         {
           "ora": 10,
-          "quota_charging": 16.7
+          "quota_charging": 17.5
         },
         {
           "ora": 11,
@@ -1185,7 +1177,7 @@
         },
         {
           "ora": 18,
-          "quota_charging": 9.0
+          "quota_charging": 8.8
         },
         {
           "ora": 19,
@@ -1212,32 +1204,32 @@
         "giorno": "giovedì",
         "quota_charging": 19.2
       },
-      "n_sessioni": 187,
+      "n_sessioni": 188,
       "durata_media_minuti": 24.3,
       "giorno_record": {
         "data": "2026-08-19",
         "minuti_ricarica_totali": 288.3
       },
-      "ultimo_uso": "2026-11-28T10:41:11+00:00",
-      "energia_totale_kwh_stimata": 18380.91,
+      "ultimo_uso": "2026-11-29T09:24:11+00:00",
+      "energia_totale_kwh_stimata": 18458.08,
       "energia_oggi_kwh": null,
       "veicoli_serviti": {
         "ultima_ora": 0,
         "ultime_24h": 1,
-        "ultimi_7_giorni": 3,
-        "ultimi_30_giorni": 6
+        "ultimi_7_giorni": 4,
+        "ultimi_30_giorni": 7
       },
       "indirizzo": "Via Ragazzi del 99",
       "cpo": "Electra Italia s.r.l.",
       "lat": 46.034485,
       "lon": 11.127442,
       "sessione_in_corso": {
-        "da": "2026-11-28T10:41:11+00:00",
+        "da": "2026-11-29T09:24:11+00:00",
         "minuti_finora": 0.0
       }
     },
     "IT*ELC*EYBYR": {
-      "n_osservazioni": 5714,
+      "n_osservazioni": 5737,
       "profilo_orario": [
         {
           "ora": 0,
@@ -1273,15 +1265,15 @@
         },
         {
           "ora": 8,
-          "quota_charging": 15.5
+          "quota_charging": 15.1
         },
         {
           "ora": 9,
-          "quota_charging": 19.5
+          "quota_charging": 19.2
         },
         {
           "ora": 10,
-          "quota_charging": 28.6
+          "quota_charging": 29.3
         },
         {
           "ora": 11,
@@ -1313,11 +1305,11 @@
         },
         {
           "ora": 18,
-          "quota_charging": 11.9
+          "quota_charging": 11.6
         },
         {
           "ora": 19,
-          "quota_charging": 12.9
+          "quota_charging": 12.8
         },
         {
           "ora": 20,
@@ -1340,36 +1332,32 @@
         "giorno": "martedì",
         "quota_charging": 22.5
       },
-      "n_sessioni": 216,
+      "n_sessioni": 217,
       "durata_media_minuti": 24.7,
       "giorno_record": {
         "data": "2026-08-08",
         "minuti_ricarica_totali": 283.2
       },
-      "ultimo_uso": "2026-11-28T10:41:11+00:00",
-      "energia_totale_kwh_stimata": 21408.45,
+      "ultimo_uso": "2026-11-28T10:56:37+00:00",
+      "energia_totale_kwh_stimata": 21485.62,
       "energia_oggi_kwh": null,
       "veicoli_serviti": {
         "ultima_ora": 0,
         "ultime_24h": 1,
-        "ultimi_7_giorni": 3,
-        "ultimi_30_giorni": 6
+        "ultimi_7_giorni": 4,
+        "ultimi_30_giorni": 7
       },
       "indirizzo": "Via Ragazzi del 99",
       "cpo": "Electra Italia s.r.l.",
       "lat": 46.034485,
-      "lon": 11.127442,
-      "sessione_in_corso": {
-        "da": "2026-11-28T10:41:11+00:00",
-        "minuti_finora": 0.0
-      }
+      "lon": 11.127442
     },
     "IT*ELC*EYMGB": {
-      "n_osservazioni": 5714,
+      "n_osservazioni": 5737,
       "profilo_orario": [
         {
           "ora": 0,
-          "quota_charging": 4.9
+          "quota_charging": 4.8
         },
         {
           "ora": 1,
@@ -1401,15 +1389,15 @@
         },
         {
           "ora": 8,
-          "quota_charging": 19.5
+          "quota_charging": 19.1
         },
         {
           "ora": 9,
-          "quota_charging": 21.6
+          "quota_charging": 22.2
         },
         {
           "ora": 10,
-          "quota_charging": 21.4
+          "quota_charging": 21.5
         },
         {
           "ora": 11,
@@ -1441,7 +1429,7 @@
         },
         {
           "ora": 18,
-          "quota_charging": 7.7
+          "quota_charging": 8.4
         },
         {
           "ora": 19,
@@ -1468,36 +1456,36 @@
         "giorno": "martedì",
         "quota_charging": 19.2
       },
-      "n_sessioni": 217,
+      "n_sessioni": 219,
       "durata_media_minuti": 23.2,
       "giorno_record": {
         "data": "2026-08-25",
         "minuti_ricarica_totali": 255.9
       },
-      "ultimo_uso": "2026-11-28T10:41:11+00:00",
-      "energia_totale_kwh_stimata": 20762.42,
-      "energia_oggi_kwh": 0.0,
+      "ultimo_uso": "2026-11-29T09:24:11+00:00",
+      "energia_totale_kwh_stimata": 20967.42,
+      "energia_oggi_kwh": null,
       "veicoli_serviti": {
-        "ultima_ora": 1,
-        "ultime_24h": 1,
-        "ultimi_7_giorni": 5,
-        "ultimi_30_giorni": 7
+        "ultima_ora": 0,
+        "ultime_24h": 3,
+        "ultimi_7_giorni": 7,
+        "ultimi_30_giorni": 9
       },
       "indirizzo": "Via Ragazzi del 99",
       "cpo": "Electra Italia s.r.l.",
       "lat": 46.034485,
       "lon": 11.127442,
       "sessione_in_corso": {
-        "da": "2026-11-28T10:20:38+00:00",
-        "minuti_finora": 20.6
+        "da": "2026-11-29T09:08:51+00:00",
+        "minuti_finora": 15.3
       }
     },
     "IT*EMO*E857*2": {
-      "n_osservazioni": 5714,
+      "n_osservazioni": 5737,
       "profilo_orario": [
         {
           "ora": 0,
-          "quota_charging": 17.4
+          "quota_charging": 17.2
         },
         {
           "ora": 1,
@@ -1529,15 +1517,15 @@
         },
         {
           "ora": 8,
-          "quota_charging": 27.7
+          "quota_charging": 27.1
         },
         {
           "ora": 9,
-          "quota_charging": 24.9
+          "quota_charging": 24.6
         },
         {
           "ora": 10,
-          "quota_charging": 18.7
+          "quota_charging": 18.5
         },
         {
           "ora": 11,
@@ -1569,11 +1557,11 @@
         },
         {
           "ora": 18,
-          "quota_charging": 15.1
+          "quota_charging": 15.0
         },
         {
           "ora": 19,
-          "quota_charging": 21.0
+          "quota_charging": 21.3
         },
         {
           "ora": 20,
@@ -1596,20 +1584,20 @@
         "giorno": "martedì",
         "quota_charging": 35.1
       },
-      "n_sessioni": 207,
-      "durata_media_minuti": 42.1,
+      "n_sessioni": 208,
+      "durata_media_minuti": 41.9,
       "giorno_record": {
         "data": "2026-08-25",
         "minuti_ricarica_totali": 658.0
       },
-      "ultimo_uso": "2026-11-18T13:35:47+00:00",
-      "energia_totale_kwh_stimata": 2518.5,
+      "ultimo_uso": "2026-11-28T19:01:05+00:00",
+      "energia_totale_kwh_stimata": 2520.38,
       "energia_oggi_kwh": null,
       "veicoli_serviti": {
         "ultima_ora": 0,
-        "ultime_24h": 0,
-        "ultimi_7_giorni": 0,
-        "ultimi_30_giorni": 17
+        "ultime_24h": 1,
+        "ultimi_7_giorni": 1,
+        "ultimi_30_giorni": 15
       },
       "indirizzo": "Strada di Vason, 70",
       "cpo": "EMOBITALY S.r.l.",
@@ -1617,7 +1605,7 @@
       "lon": 11.058332
     },
     "IT*EMOE1273": {
-      "n_osservazioni": 5714,
+      "n_osservazioni": 5737,
       "profilo_orario": [
         {
           "ora": 0,
@@ -1653,15 +1641,15 @@
         },
         {
           "ora": 8,
-          "quota_charging": 9.5
+          "quota_charging": 9.3
         },
         {
           "ora": 9,
-          "quota_charging": 12.3
+          "quota_charging": 12.1
         },
         {
           "ora": 10,
-          "quota_charging": 10.9
+          "quota_charging": 10.8
         },
         {
           "ora": 11,
@@ -1693,11 +1681,11 @@
         },
         {
           "ora": 18,
-          "quota_charging": 19.3
+          "quota_charging": 18.8
         },
         {
           "ora": 19,
-          "quota_charging": 23.1
+          "quota_charging": 23.0
         },
         {
           "ora": 20,
@@ -1741,7 +1729,7 @@
       "lon": 11.058332
     },
     "IT*ENX*E20XM32T7KK3AR00101*1": {
-      "n_osservazioni": 5714,
+      "n_osservazioni": 5737,
       "profilo_orario": [
         {
           "ora": 0,
@@ -1777,15 +1765,15 @@
         },
         {
           "ora": 8,
-          "quota_charging": 8.2
+          "quota_charging": 8.0
         },
         {
           "ora": 9,
-          "quota_charging": 9.3
+          "quota_charging": 9.2
         },
         {
           "ora": 10,
-          "quota_charging": 17.3
+          "quota_charging": 17.2
         },
         {
           "ora": 11,
@@ -1817,7 +1805,7 @@
         },
         {
           "ora": 18,
-          "quota_charging": 12.2
+          "quota_charging": 11.9
         },
         {
           "ora": 19,
@@ -1852,9 +1840,9 @@
       },
       "ultimo_uso": "2026-11-28T10:15:30+00:00",
       "energia_totale_kwh_stimata": 2712.27,
-      "energia_oggi_kwh": 4.29,
+      "energia_oggi_kwh": null,
       "veicoli_serviti": {
-        "ultima_ora": 1,
+        "ultima_ora": 0,
         "ultime_24h": 1,
         "ultimi_7_giorni": 1,
         "ultimi_30_giorni": 20
@@ -1865,7 +1853,7 @@
       "lon": 11.121372
     },
     "IT*ENX*E20XM32T7KK3AR00101*2": {
-      "n_osservazioni": 5714,
+      "n_osservazioni": 5737,
       "profilo_orario": [
         {
           "ora": 0,
@@ -1989,11 +1977,11 @@
       "lon": 11.121372
     },
     "IT*ENX*E20XM32T7KK3AR00101*3": {
-      "n_osservazioni": 5714,
+      "n_osservazioni": 5737,
       "profilo_orario": [
         {
           "ora": 0,
-          "quota_charging": 45.1
+          "quota_charging": 45.5
         },
         {
           "ora": 1,
@@ -2025,15 +2013,15 @@
         },
         {
           "ora": 8,
-          "quota_charging": 42.3
+          "quota_charging": 43.6
         },
         {
           "ora": 9,
-          "quota_charging": 24.3
+          "quota_charging": 25.1
         },
         {
           "ora": 10,
-          "quota_charging": 37.4
+          "quota_charging": 38.0
         },
         {
           "ora": 11,
@@ -2065,11 +2053,11 @@
         },
         {
           "ora": 18,
-          "quota_charging": 38.3
+          "quota_charging": 40.0
         },
         {
           "ora": 19,
-          "quota_charging": 34.6
+          "quota_charging": 34.8
         },
         {
           "ora": 20,
@@ -2092,32 +2080,32 @@
         "giorno": "martedì",
         "quota_charging": 42.1
       },
-      "n_sessioni": 380,
-      "durata_media_minuti": 35.5,
+      "n_sessioni": 383,
+      "durata_media_minuti": 35.6,
       "giorno_record": {
         "data": "2026-09-15",
         "minuti_ricarica_totali": 281.3
       },
-      "ultimo_uso": "2026-11-28T10:41:11+00:00",
-      "energia_totale_kwh_stimata": 3604.55,
+      "ultimo_uso": "2026-11-29T09:24:11+00:00",
+      "energia_totale_kwh_stimata": 3644.03,
       "energia_oggi_kwh": 0.0,
       "veicoli_serviti": {
         "ultima_ora": 0,
-        "ultime_24h": 2,
-        "ultimi_7_giorni": 25,
-        "ultimi_30_giorni": 99
+        "ultime_24h": 3,
+        "ultimi_7_giorni": 24,
+        "ultimi_30_giorni": 100
       },
       "indirizzo": "Via del Brennero",
       "cpo": "ENEL X WAY ITALIA SRL",
       "lat": 46.08146,
       "lon": 11.121372,
       "sessione_in_corso": {
-        "da": "2026-11-28T10:00:04+00:00",
-        "minuti_finora": 41.1
+        "da": "2026-11-29T08:27:55+00:00",
+        "minuti_finora": 56.3
       }
     },
     "IT*ENX*E20XP22T3KK4AL00176*1": {
-      "n_osservazioni": 5714,
+      "n_osservazioni": 5737,
       "profilo_orario": [
         {
           "ora": 0,
@@ -2157,11 +2145,11 @@
         },
         {
           "ora": 9,
-          "quota_charging": 18.3
+          "quota_charging": 19.2
         },
         {
           "ora": 10,
-          "quota_charging": 9.9
+          "quota_charging": 9.8
         },
         {
           "ora": 11,
@@ -2193,11 +2181,11 @@
         },
         {
           "ora": 18,
-          "quota_charging": 23.8
+          "quota_charging": 23.1
         },
         {
           "ora": 19,
-          "quota_charging": 19.7
+          "quota_charging": 19.6
         },
         {
           "ora": 20,
@@ -2218,7 +2206,7 @@
       ],
       "giorno_settimana_piu_usato": {
         "giorno": "sabato",
-        "quota_charging": 29.2
+        "quota_charging": 28.8
       },
       "n_sessioni": 162,
       "durata_media_minuti": 41.3,
@@ -2226,26 +2214,30 @@
         "data": "2026-08-08",
         "minuti_ricarica_totali": 649.5
       },
-      "ultimo_uso": "2026-11-27T17:58:17+00:00",
+      "ultimo_uso": "2026-11-29T09:24:11+00:00",
       "energia_totale_kwh_stimata": 1757.58,
       "energia_oggi_kwh": null,
       "veicoli_serviti": {
         "ultima_ora": 0,
-        "ultime_24h": 1,
-        "ultimi_7_giorni": 6,
-        "ultimi_30_giorni": 38
+        "ultime_24h": 0,
+        "ultimi_7_giorni": 5,
+        "ultimi_30_giorni": 37
       },
       "indirizzo": "Via Dietro le Mura A, 25",
       "cpo": "ENEL X WAY ITALIA SRL",
       "lat": 46.065312,
-      "lon": 11.12448
+      "lon": 11.12448,
+      "sessione_in_corso": {
+        "da": "2026-11-29T08:53:31+00:00",
+        "minuti_finora": 30.7
+      }
     },
     "IT*ENX*E20XP22T3KK4AL00176*2": {
-      "n_osservazioni": 5714,
+      "n_osservazioni": 5737,
       "profilo_orario": [
         {
           "ora": 0,
-          "quota_charging": 11.8
+          "quota_charging": 11.7
         },
         {
           "ora": 1,
@@ -2277,15 +2269,15 @@
         },
         {
           "ora": 8,
-          "quota_charging": 36.4
+          "quota_charging": 35.6
         },
         {
           "ora": 9,
-          "quota_charging": 38.3
+          "quota_charging": 37.9
         },
         {
           "ora": 10,
-          "quota_charging": 36.7
+          "quota_charging": 36.4
         },
         {
           "ora": 11,
@@ -2317,11 +2309,11 @@
         },
         {
           "ora": 18,
-          "quota_charging": 41.5
+          "quota_charging": 41.9
         },
         {
           "ora": 19,
-          "quota_charging": 43.1
+          "quota_charging": 43.2
         },
         {
           "ora": 20,
@@ -2344,20 +2336,20 @@
         "giorno": "giovedì",
         "quota_charging": 33.8
       },
-      "n_sessioni": 262,
+      "n_sessioni": 263,
       "durata_media_minuti": 36.0,
       "giorno_record": {
         "data": "2026-08-08",
         "minuti_ricarica_totali": 488.7
       },
-      "ultimo_uso": "2026-11-27T18:54:50+00:00",
-      "energia_totale_kwh_stimata": 2695.89,
+      "ultimo_uso": "2026-11-28T19:01:05+00:00",
+      "energia_totale_kwh_stimata": 2706.31,
       "energia_oggi_kwh": null,
       "veicoli_serviti": {
         "ultima_ora": 0,
         "ultime_24h": 1,
-        "ultimi_7_giorni": 4,
-        "ultimi_30_giorni": 37
+        "ultimi_7_giorni": 5,
+        "ultimi_30_giorni": 34
       },
       "indirizzo": "Via Dietro le Mura A, 25",
       "cpo": "ENEL X WAY ITALIA SRL",
@@ -2365,7 +2357,7 @@
       "lon": 11.12448
     },
     "IT*ENX*E21BZ1518A*1": {
-      "n_osservazioni": 5714,
+      "n_osservazioni": 5737,
       "profilo_orario": [
         {
           "ora": 0,
@@ -2401,15 +2393,15 @@
         },
         {
           "ora": 8,
-          "quota_charging": 15.5
+          "quota_charging": 15.1
         },
         {
           "ora": 9,
-          "quota_charging": 15.3
+          "quota_charging": 15.1
         },
         {
           "ora": 10,
-          "quota_charging": 26.2
+          "quota_charging": 25.9
         },
         {
           "ora": 11,
@@ -2441,7 +2433,7 @@
         },
         {
           "ora": 18,
-          "quota_charging": 10.0
+          "quota_charging": 9.7
         },
         {
           "ora": 19,
@@ -2489,7 +2481,7 @@
       "lon": 11.114552
     },
     "IT*ENX*E21BZ1518A*2": {
-      "n_osservazioni": 5714,
+      "n_osservazioni": 5737,
       "profilo_orario": [
         {
           "ora": 0,
@@ -2525,7 +2517,7 @@
         },
         {
           "ora": 8,
-          "quota_charging": 4.1
+          "quota_charging": 4.0
         },
         {
           "ora": 9,
@@ -2613,11 +2605,11 @@
       "lon": 11.114552
     },
     "IT*ENX*E21BZ1518A*3": {
-      "n_osservazioni": 5714,
+      "n_osservazioni": 5737,
       "profilo_orario": [
         {
           "ora": 0,
-          "quota_charging": 4.2
+          "quota_charging": 4.1
         },
         {
           "ora": 1,
@@ -2649,15 +2641,15 @@
         },
         {
           "ora": 8,
-          "quota_charging": 21.4
+          "quota_charging": 20.9
         },
         {
           "ora": 9,
-          "quota_charging": 21.0
+          "quota_charging": 20.7
         },
         {
           "ora": 10,
-          "quota_charging": 18.0
+          "quota_charging": 18.9
         },
         {
           "ora": 11,
@@ -2689,7 +2681,7 @@
         },
         {
           "ora": 18,
-          "quota_charging": 14.1
+          "quota_charging": 13.8
         },
         {
           "ora": 19,
@@ -2716,32 +2708,28 @@
         "giorno": "sabato",
         "quota_charging": 22.0
       },
-      "n_sessioni": 149,
-      "durata_media_minuti": 35.8,
+      "n_sessioni": 150,
+      "durata_media_minuti": 36.0,
       "giorno_record": {
         "data": "2026-08-20",
         "minuti_ricarica_totali": 204.4
       },
-      "ultimo_uso": "2026-11-28T10:41:11+00:00",
-      "energia_totale_kwh_stimata": 1577.14,
+      "ultimo_uso": "2026-11-28T10:56:37+00:00",
+      "energia_totale_kwh_stimata": 1595.99,
       "energia_oggi_kwh": null,
       "veicoli_serviti": {
         "ultima_ora": 0,
         "ultime_24h": 1,
-        "ultimi_7_giorni": 5,
-        "ultimi_30_giorni": 35
+        "ultimi_7_giorni": 6,
+        "ultimi_30_giorni": 33
       },
       "indirizzo": "Via Roberto da Sanseverino 97",
       "cpo": "ENX",
       "lat": 46.058495,
-      "lon": 11.114552,
-      "sessione_in_corso": {
-        "da": "2026-11-28T10:05:13+00:00",
-        "minuti_finora": 36.0
-      }
+      "lon": 11.114552
     },
     "IT*ENX*E21XP22T3KKJAK00663*1": {
-      "n_osservazioni": 5714,
+      "n_osservazioni": 5737,
       "profilo_orario": [
         {
           "ora": 0,
@@ -2777,15 +2765,15 @@
         },
         {
           "ora": 8,
-          "quota_charging": 10.0
+          "quota_charging": 9.8
         },
         {
           "ora": 9,
-          "quota_charging": 18.9
+          "quota_charging": 18.6
         },
         {
           "ora": 10,
-          "quota_charging": 22.4
+          "quota_charging": 23.2
         },
         {
           "ora": 11,
@@ -2817,7 +2805,7 @@
         },
         {
           "ora": 18,
-          "quota_charging": 3.5
+          "quota_charging": 3.4
         },
         {
           "ora": 19,
@@ -2844,36 +2832,32 @@
         "giorno": "giovedì",
         "quota_charging": 17.4
       },
-      "n_sessioni": 87,
-      "durata_media_minuti": 38.4,
+      "n_sessioni": 88,
+      "durata_media_minuti": 38.6,
       "giorno_record": {
         "data": "2026-08-17",
         "minuti_ricarica_totali": 410.9
       },
-      "ultimo_uso": "2026-11-28T10:41:11+00:00",
-      "energia_totale_kwh_stimata": 485.23,
+      "ultimo_uso": "2026-11-28T10:56:37+00:00",
+      "energia_totale_kwh_stimata": 495.6,
       "energia_oggi_kwh": null,
       "veicoli_serviti": {
         "ultima_ora": 0,
-        "ultime_24h": 0,
-        "ultimi_7_giorni": 8,
-        "ultimi_30_giorni": 40
+        "ultime_24h": 1,
+        "ultimi_7_giorni": 9,
+        "ultimi_30_giorni": 37
       },
       "indirizzo": "Roberto Da Sanseverino",
       "cpo": "ENEL X WAY ITALIA SRL",
       "lat": 46.058839,
-      "lon": 11.114058,
-      "sessione_in_corso": {
-        "da": "2026-11-28T10:00:04+00:00",
-        "minuti_finora": 41.1
-      }
+      "lon": 11.114058
     },
     "IT*ENX*E21XP22T3KKJAK00663*2": {
-      "n_osservazioni": 5714,
+      "n_osservazioni": 5737,
       "profilo_orario": [
         {
           "ora": 0,
-          "quota_charging": 4.2
+          "quota_charging": 4.1
         },
         {
           "ora": 1,
@@ -2905,15 +2889,15 @@
         },
         {
           "ora": 8,
-          "quota_charging": 11.4
+          "quota_charging": 11.1
         },
         {
           "ora": 9,
-          "quota_charging": 15.0
+          "quota_charging": 14.8
         },
         {
           "ora": 10,
-          "quota_charging": 26.9
+          "quota_charging": 27.6
         },
         {
           "ora": 11,
@@ -2945,11 +2929,11 @@
         },
         {
           "ora": 18,
-          "quota_charging": 9.0
+          "quota_charging": 8.8
         },
         {
           "ora": 19,
-          "quota_charging": 5.8
+          "quota_charging": 5.7
         },
         {
           "ora": 20,
@@ -2972,36 +2956,32 @@
         "giorno": "martedì",
         "quota_charging": 23.3
       },
-      "n_sessioni": 123,
-      "durata_media_minuti": 38.0,
+      "n_sessioni": 124,
+      "durata_media_minuti": 38.2,
       "giorno_record": {
         "data": "2026-08-17",
         "minuti_ricarica_totali": 240.0
       },
-      "ultimo_uso": "2026-11-28T10:41:11+00:00",
-      "energia_totale_kwh_stimata": 648.36,
+      "ultimo_uso": "2026-11-28T10:56:37+00:00",
+      "energia_totale_kwh_stimata": 657.78,
       "energia_oggi_kwh": null,
       "veicoli_serviti": {
         "ultima_ora": 0,
-        "ultime_24h": 0,
-        "ultimi_7_giorni": 1,
-        "ultimi_30_giorni": 42
+        "ultime_24h": 1,
+        "ultimi_7_giorni": 2,
+        "ultimi_30_giorni": 43
       },
       "indirizzo": "Roberto Da Sanseverino",
       "cpo": "ENEL X WAY ITALIA SRL",
       "lat": 46.058839,
-      "lon": 11.114058,
-      "sessione_in_corso": {
-        "da": "2026-11-28T10:05:13+00:00",
-        "minuti_finora": 36.0
-      }
+      "lon": 11.114058
     },
     "IT*ENX*E25XP22T3QQ2DA00020*1": {
-      "n_osservazioni": 5714,
+      "n_osservazioni": 5737,
       "profilo_orario": [
         {
           "ora": 0,
-          "quota_charging": 4.9
+          "quota_charging": 4.8
         },
         {
           "ora": 1,
@@ -3033,11 +3013,11 @@
         },
         {
           "ora": 8,
-          "quota_charging": 11.4
+          "quota_charging": 11.1
         },
         {
           "ora": 9,
-          "quota_charging": 12.0
+          "quota_charging": 11.8
         },
         {
           "ora": 10,
@@ -3121,7 +3101,7 @@
       "lon": 11.114357
     },
     "IT*ENX*E25XP22T3QQ2DA00020*2": {
-      "n_osservazioni": 5714,
+      "n_osservazioni": 5737,
       "profilo_orario": [
         {
           "ora": 0,
@@ -3157,15 +3137,15 @@
         },
         {
           "ora": 8,
-          "quota_charging": 5.5
+          "quota_charging": 5.3
         },
         {
           "ora": 9,
-          "quota_charging": 10.8
+          "quota_charging": 10.7
         },
         {
           "ora": 10,
-          "quota_charging": 10.5
+          "quota_charging": 10.4
         },
         {
           "ora": 11,
@@ -3197,11 +3177,11 @@
         },
         {
           "ora": 18,
-          "quota_charging": 11.6
+          "quota_charging": 11.2
         },
         {
           "ora": 19,
-          "quota_charging": 8.5
+          "quota_charging": 8.4
         },
         {
           "ora": 20,
@@ -3222,7 +3202,7 @@
       ],
       "giorno_settimana_piu_usato": {
         "giorno": "sabato",
-        "quota_charging": 17.7
+        "quota_charging": 17.4
       },
       "n_sessioni": 87,
       "durata_media_minuti": 43.8,
@@ -3245,7 +3225,7 @@
       "lon": 11.114357
     },
     "IT*EWI*E22BZ3668A*1": {
-      "n_osservazioni": 5714,
+      "n_osservazioni": 5737,
       "profilo_orario": [
         {
           "ora": 0,
@@ -3363,11 +3343,11 @@
       "lon": 11.11428
     },
     "IT*EWI*EEW0307S1*1": {
-      "n_osservazioni": 5714,
+      "n_osservazioni": 5737,
       "profilo_orario": [
         {
           "ora": 0,
-          "quota_charging": 11.1
+          "quota_charging": 11.0
         },
         {
           "ora": 1,
@@ -3399,15 +3379,15 @@
         },
         {
           "ora": 8,
-          "quota_charging": 23.2
+          "quota_charging": 22.7
         },
         {
           "ora": 9,
-          "quota_charging": 26.9
+          "quota_charging": 26.6
         },
         {
           "ora": 10,
-          "quota_charging": 34.7
+          "quota_charging": 34.3
         },
         {
           "ora": 11,
@@ -3439,7 +3419,7 @@
         },
         {
           "ora": 18,
-          "quota_charging": 19.0
+          "quota_charging": 18.4
         },
         {
           "ora": 19,
@@ -3479,7 +3459,7 @@
         "ultima_ora": 0,
         "ultime_24h": 0,
         "ultimi_7_giorni": 3,
-        "ultimi_30_giorni": 30
+        "ultimi_30_giorni": 26
       },
       "indirizzo": "Via Ezio Maccani, 133",
       "cpo": "EWIVA SRL",
@@ -3487,11 +3467,11 @@
       "lon": 11.11428
     },
     "IT*IOY*E421701": {
-      "n_osservazioni": 5714,
+      "n_osservazioni": 5737,
       "profilo_orario": [
         {
           "ora": 0,
-          "quota_charging": 13.2
+          "quota_charging": 13.1
         },
         {
           "ora": 1,
@@ -3523,15 +3503,15 @@
         },
         {
           "ora": 8,
-          "quota_charging": 38.2
+          "quota_charging": 37.3
         },
         {
           "ora": 9,
-          "quota_charging": 39.5
+          "quota_charging": 39.1
         },
         {
           "ora": 10,
-          "quota_charging": 44.6
+          "quota_charging": 44.1
         },
         {
           "ora": 11,
@@ -3563,11 +3543,11 @@
         },
         {
           "ora": 18,
-          "quota_charging": 16.7
+          "quota_charging": 16.2
         },
         {
           "ora": 19,
-          "quota_charging": 13.6
+          "quota_charging": 13.5
         },
         {
           "ora": 20,
@@ -3588,7 +3568,7 @@
       ],
       "giorno_settimana_piu_usato": {
         "giorno": "domenica",
-        "quota_charging": 34.0
+        "quota_charging": 33.7
       },
       "n_sessioni": 405,
       "durata_media_minuti": 19.5,
@@ -3601,9 +3581,9 @@
       "energia_oggi_kwh": null,
       "veicoli_serviti": {
         "ultima_ora": 0,
-        "ultime_24h": 1,
-        "ultimi_7_giorni": 5,
-        "ultimi_30_giorni": 16
+        "ultime_24h": 0,
+        "ultimi_7_giorni": 4,
+        "ultimi_30_giorni": 15
       },
       "indirizzo": "Via Ezio Maccani 157",
       "cpo": "IONITY GMBH",
@@ -3611,7 +3591,7 @@
       "lon": 11.1111
     },
     "IT*IOY*E421702": {
-      "n_osservazioni": 5714,
+      "n_osservazioni": 5737,
       "profilo_orario": [
         {
           "ora": 0,
@@ -3647,15 +3627,15 @@
         },
         {
           "ora": 8,
-          "quota_charging": 15.9
+          "quota_charging": 17.3
         },
         {
           "ora": 9,
-          "quota_charging": 21.3
+          "quota_charging": 22.2
         },
         {
           "ora": 10,
-          "quota_charging": 17.0
+          "quota_charging": 16.8
         },
         {
           "ora": 11,
@@ -3687,7 +3667,7 @@
         },
         {
           "ora": 18,
-          "quota_charging": 8.0
+          "quota_charging": 10.6
         },
         {
           "ora": 19,
@@ -3711,35 +3691,39 @@
         }
       ],
       "giorno_settimana_piu_usato": {
-        "giorno": "venerdì",
-        "quota_charging": 14.3
+        "giorno": "sabato",
+        "quota_charging": 14.5
       },
-      "n_sessioni": 156,
-      "durata_media_minuti": 20.5,
+      "n_sessioni": 157,
+      "durata_media_minuti": 20.7,
       "giorno_record": {
         "data": "2026-08-09",
         "minuti_ricarica_totali": 216.6
       },
-      "ultimo_uso": "2026-11-26T14:51:48+00:00",
-      "energia_totale_kwh_stimata": 14601.65,
+      "ultimo_uso": "2026-11-29T09:24:11+00:00",
+      "energia_totale_kwh_stimata": 14870.08,
       "energia_oggi_kwh": null,
       "veicoli_serviti": {
         "ultima_ora": 0,
-        "ultime_24h": 0,
-        "ultimi_7_giorni": 4,
-        "ultimi_30_giorni": 26
+        "ultime_24h": 1,
+        "ultimi_7_giorni": 5,
+        "ultimi_30_giorni": 25
       },
       "indirizzo": "Via Ezio Maccani 157",
       "cpo": "IONITY GMBH",
       "lat": 46.08704,
-      "lon": 11.1111
+      "lon": 11.1111,
+      "sessione_in_corso": {
+        "da": "2026-11-29T08:33:04+00:00",
+        "minuti_finora": 51.1
+      }
     },
     "IT*IOY*E421703": {
-      "n_osservazioni": 5714,
+      "n_osservazioni": 5737,
       "profilo_orario": [
         {
           "ora": 0,
-          "quota_charging": 4.2
+          "quota_charging": 4.1
         },
         {
           "ora": 1,
@@ -3771,15 +3755,15 @@
         },
         {
           "ora": 8,
-          "quota_charging": 48.6
+          "quota_charging": 47.6
         },
         {
           "ora": 9,
-          "quota_charging": 51.2
+          "quota_charging": 50.6
         },
         {
           "ora": 10,
-          "quota_charging": 39.5
+          "quota_charging": 39.7
         },
         {
           "ora": 11,
@@ -3811,11 +3795,11 @@
         },
         {
           "ora": 18,
-          "quota_charging": 16.7
+          "quota_charging": 16.2
         },
         {
           "ora": 19,
-          "quota_charging": 10.2
+          "quota_charging": 10.1
         },
         {
           "ora": 20,
@@ -3836,34 +3820,30 @@
       ],
       "giorno_settimana_piu_usato": {
         "giorno": "sabato",
-        "quota_charging": 35.6
+        "quota_charging": 35.4
       },
-      "n_sessioni": 422,
-      "durata_media_minuti": 19.1,
+      "n_sessioni": 423,
+      "durata_media_minuti": 19.2,
       "giorno_record": {
         "data": "2026-08-26",
         "minuti_ricarica_totali": 251.5
       },
-      "ultimo_uso": "2026-11-28T10:41:11+00:00",
-      "energia_totale_kwh_stimata": 38626.94,
+      "ultimo_uso": "2026-11-28T10:51:29+00:00",
+      "energia_totale_kwh_stimata": 38776.95,
       "energia_oggi_kwh": null,
       "veicoli_serviti": {
         "ultima_ora": 0,
-        "ultime_24h": 0,
+        "ultime_24h": 1,
         "ultimi_7_giorni": 2,
-        "ultimi_30_giorni": 21
+        "ultimi_30_giorni": 20
       },
       "indirizzo": "Via Ezio Maccani 157",
       "cpo": "IONITY GMBH",
       "lat": 46.08704,
-      "lon": 11.1111,
-      "sessione_in_corso": {
-        "da": "2026-11-28T10:25:46+00:00",
-        "minuti_finora": 15.4
-      }
+      "lon": 11.1111
     },
     "IT*IOY*E421704": {
-      "n_osservazioni": 5714,
+      "n_osservazioni": 5737,
       "profilo_orario": [
         {
           "ora": 0,
@@ -3899,15 +3879,15 @@
         },
         {
           "ora": 8,
-          "quota_charging": 33.2
+          "quota_charging": 32.4
         },
         {
           "ora": 9,
-          "quota_charging": 49.4
+          "quota_charging": 48.8
         },
         {
           "ora": 10,
-          "quota_charging": 39.8
+          "quota_charging": 39.4
         },
         {
           "ora": 11,
@@ -3939,7 +3919,7 @@
         },
         {
           "ora": 18,
-          "quota_charging": 16.1
+          "quota_charging": 15.6
         },
         {
           "ora": 19,
@@ -3964,7 +3944,7 @@
       ],
       "giorno_settimana_piu_usato": {
         "giorno": "sabato",
-        "quota_charging": 29.9
+        "quota_charging": 29.5
       },
       "n_sessioni": 385,
       "durata_media_minuti": 19.4,
@@ -3979,7 +3959,7 @@
         "ultima_ora": 0,
         "ultime_24h": 0,
         "ultimi_7_giorni": 5,
-        "ultimi_30_giorni": 25
+        "ultimi_30_giorni": 24
       },
       "indirizzo": "Via Ezio Maccani 157",
       "cpo": "IONITY GMBH",
@@ -3987,7 +3967,7 @@
       "lon": 11.1111
     },
     "IT*IOY*E421705": {
-      "n_osservazioni": 5714,
+      "n_osservazioni": 5737,
       "profilo_orario": [
         {
           "ora": 0,
@@ -4023,15 +4003,15 @@
         },
         {
           "ora": 8,
-          "quota_charging": 44.1
+          "quota_charging": 44.9
         },
         {
           "ora": 9,
-          "quota_charging": 45.5
+          "quota_charging": 46.2
         },
         {
           "ora": 10,
-          "quota_charging": 52.7
+          "quota_charging": 52.2
         },
         {
           "ora": 11,
@@ -4063,7 +4043,7 @@
         },
         {
           "ora": 18,
-          "quota_charging": 12.9
+          "quota_charging": 12.5
         },
         {
           "ora": 19,
@@ -4087,8 +4067,8 @@
         }
       ],
       "giorno_settimana_piu_usato": {
-        "giorno": "sabato",
-        "quota_charging": 33.0
+        "giorno": "domenica",
+        "quota_charging": 32.8
       },
       "n_sessioni": 471,
       "durata_media_minuti": 18.8,
@@ -4096,22 +4076,26 @@
         "data": "2026-08-14",
         "minuti_ricarica_totali": 271.1
       },
-      "ultimo_uso": "2026-11-27T18:18:51+00:00",
+      "ultimo_uso": "2026-11-29T09:24:11+00:00",
       "energia_totale_kwh_stimata": 30170.72,
       "energia_oggi_kwh": null,
       "veicoli_serviti": {
         "ultima_ora": 0,
-        "ultime_24h": 1,
-        "ultimi_7_giorni": 7,
-        "ultimi_30_giorni": 31
+        "ultime_24h": 0,
+        "ultimi_7_giorni": 6,
+        "ultimi_30_giorni": 30
       },
       "indirizzo": "Via Ezio Maccani 157",
       "cpo": "IONITY GMBH",
       "lat": 46.08704,
-      "lon": 11.1111
+      "lon": 11.1111,
+      "sessione_in_corso": {
+        "da": "2026-11-29T08:33:04+00:00",
+        "minuti_finora": 51.1
+      }
     },
     "IT*IOY*E421706": {
-      "n_osservazioni": 5714,
+      "n_osservazioni": 5737,
       "profilo_orario": [
         {
           "ora": 0,
@@ -4147,15 +4131,15 @@
         },
         {
           "ora": 8,
-          "quota_charging": 41.8
+          "quota_charging": 40.9
         },
         {
           "ora": 9,
-          "quota_charging": 45.2
+          "quota_charging": 44.7
         },
         {
           "ora": 10,
-          "quota_charging": 48.0
+          "quota_charging": 47.5
         },
         {
           "ora": 11,
@@ -4187,7 +4171,7 @@
         },
         {
           "ora": 18,
-          "quota_charging": 26.4
+          "quota_charging": 25.6
         },
         {
           "ora": 19,
@@ -4212,7 +4196,7 @@
       ],
       "giorno_settimana_piu_usato": {
         "giorno": "domenica",
-        "quota_charging": 36.1
+        "quota_charging": 35.7
       },
       "n_sessioni": 488,
       "durata_media_minuti": 19.1,
@@ -4227,7 +4211,7 @@
         "ultima_ora": 0,
         "ultime_24h": 0,
         "ultimi_7_giorni": 2,
-        "ultimi_30_giorni": 38
+        "ultimi_30_giorni": 37
       },
       "indirizzo": "Via Ezio Maccani 157",
       "cpo": "IONITY GMBH",
@@ -4235,7 +4219,7 @@
       "lon": 11.1111
     },
     "IT*IPE*EDC001386*1": {
-      "n_osservazioni": 5714,
+      "n_osservazioni": 5737,
       "profilo_orario": [
         {
           "ora": 0,
@@ -4271,11 +4255,11 @@
         },
         {
           "ora": 8,
-          "quota_charging": 5.5
+          "quota_charging": 5.3
         },
         {
           "ora": 9,
-          "quota_charging": 11.4
+          "quota_charging": 11.2
         },
         {
           "ora": 10,
@@ -4359,7 +4343,7 @@
       "lon": 11.11388
     },
     "IT*IPE*EDC001386*2": {
-      "n_osservazioni": 5714,
+      "n_osservazioni": 5737,
       "profilo_orario": [
         {
           "ora": 0,
@@ -4395,15 +4379,15 @@
         },
         {
           "ora": 8,
-          "quota_charging": 4.5
+          "quota_charging": 4.4
         },
         {
           "ora": 9,
-          "quota_charging": 4.8
+          "quota_charging": 4.7
         },
         {
           "ora": 10,
-          "quota_charging": 5.8
+          "quota_charging": 5.7
         },
         {
           "ora": 11,
@@ -4435,7 +4419,7 @@
         },
         {
           "ora": 18,
-          "quota_charging": 4.5
+          "quota_charging": 4.4
         },
         {
           "ora": 19,
@@ -4460,7 +4444,7 @@
       ],
       "giorno_settimana_piu_usato": {
         "giorno": "domenica",
-        "quota_charging": 10.8
+        "quota_charging": 10.7
       },
       "n_sessioni": 51,
       "durata_media_minuti": 26.1,
@@ -4483,7 +4467,7 @@
       "lon": 11.11388
     },
     "IT*PLN*EE000255*1": {
-      "n_osservazioni": 5714,
+      "n_osservazioni": 5737,
       "profilo_orario": [
         {
           "ora": 0,
@@ -4519,15 +4503,15 @@
         },
         {
           "ora": 8,
-          "quota_charging": 6.8
+          "quota_charging": 6.7
         },
         {
           "ora": 9,
-          "quota_charging": 6.6
+          "quota_charging": 6.5
         },
         {
           "ora": 10,
-          "quota_charging": 4.8
+          "quota_charging": 4.7
         },
         {
           "ora": 11,
@@ -4607,7 +4591,7 @@
       "lon": 11.114323
     },
     "IT*PLN*EE000255*2": {
-      "n_osservazioni": 5714,
+      "n_osservazioni": 5737,
       "profilo_orario": [
         {
           "ora": 0,
@@ -4643,11 +4627,11 @@
         },
         {
           "ora": 8,
-          "quota_charging": 4.1
+          "quota_charging": 4.0
         },
         {
           "ora": 9,
-          "quota_charging": 4.2
+          "quota_charging": 4.1
         },
         {
           "ora": 10,
@@ -4731,7 +4715,7 @@
       "lon": 11.114323
     },
     "IT*PLN*EE000256*1": {
-      "n_osservazioni": 5714,
+      "n_osservazioni": 5737,
       "profilo_orario": [
         {
           "ora": 0,
@@ -4767,11 +4751,11 @@
         },
         {
           "ora": 8,
-          "quota_charging": 4.1
+          "quota_charging": 4.0
         },
         {
           "ora": 9,
-          "quota_charging": 4.2
+          "quota_charging": 4.1
         },
         {
           "ora": 10,
@@ -4855,11 +4839,11 @@
       "lon": 11.114323
     },
     "IT*PLN*EE000256*2": {
-      "n_osservazioni": 5714,
+      "n_osservazioni": 5737,
       "profilo_orario": [
         {
           "ora": 0,
-          "quota_charging": 4.9
+          "quota_charging": 4.8
         },
         {
           "ora": 1,
@@ -4891,11 +4875,11 @@
         },
         {
           "ora": 8,
-          "quota_charging": 21.4
+          "quota_charging": 21.8
         },
         {
           "ora": 9,
-          "quota_charging": 19.8
+          "quota_charging": 20.7
         },
         {
           "ora": 10,
@@ -4931,7 +4915,7 @@
         },
         {
           "ora": 18,
-          "quota_charging": 2.6
+          "quota_charging": 2.5
         },
         {
           "ora": 19,
@@ -4964,7 +4948,7 @@
         "data": "2026-08-25",
         "minuti_ricarica_totali": 237.7
       },
-      "ultimo_uso": "2026-11-27T08:26:24+00:00",
+      "ultimo_uso": "2026-11-29T09:24:11+00:00",
       "energia_totale_kwh_stimata": 642.58,
       "energia_oggi_kwh": null,
       "veicoli_serviti": {
@@ -4976,14 +4960,18 @@
       "indirizzo": "Via Stella, 9/l",
       "cpo": "BEC",
       "lat": 46.036899,
-      "lon": 11.114323
+      "lon": 11.114323,
+      "sessione_in_corso": {
+        "da": "2026-11-29T08:48:23+00:00",
+        "minuti_finora": 35.8
+      }
     },
     "IT*PLN*EE006443*1": {
-      "n_osservazioni": 5714,
+      "n_osservazioni": 5737,
       "profilo_orario": [
         {
           "ora": 0,
-          "quota_charging": 5.6
+          "quota_charging": 5.5
         },
         {
           "ora": 1,
@@ -5015,15 +5003,15 @@
         },
         {
           "ora": 8,
-          "quota_charging": 45.0
+          "quota_charging": 44.9
         },
         {
           "ora": 9,
-          "quota_charging": 49.1
+          "quota_charging": 49.7
         },
         {
           "ora": 10,
-          "quota_charging": 51.7
+          "quota_charging": 52.2
         },
         {
           "ora": 11,
@@ -5055,11 +5043,11 @@
         },
         {
           "ora": 18,
-          "quota_charging": 24.8
+          "quota_charging": 26.9
         },
         {
           "ora": 19,
-          "quota_charging": 31.2
+          "quota_charging": 31.4
         },
         {
           "ora": 20,
@@ -5082,36 +5070,36 @@
         "giorno": "venerdì",
         "quota_charging": 46.8
       },
-      "n_sessioni": 231,
+      "n_sessioni": 233,
       "durata_media_minuti": 40.0,
       "giorno_record": {
         "data": "2026-08-14",
         "minuti_ricarica_totali": 712.5
       },
-      "ultimo_uso": "2026-11-28T10:41:11+00:00",
-      "energia_totale_kwh_stimata": 2861.85,
+      "ultimo_uso": "2026-11-29T09:24:11+00:00",
+      "energia_totale_kwh_stimata": 2892.11,
       "energia_oggi_kwh": null,
       "veicoli_serviti": {
         "ultima_ora": 0,
-        "ultime_24h": 0,
+        "ultime_24h": 2,
         "ultimi_7_giorni": 7,
-        "ultimi_30_giorni": 42
+        "ultimi_30_giorni": 44
       },
       "indirizzo": "Via del Travai",
       "cpo": "BEC",
       "lat": 46.064568,
       "lon": 11.119838,
       "sessione_in_corso": {
-        "da": "2026-11-28T10:25:46+00:00",
-        "minuti_finora": 15.4
+        "da": "2026-11-29T08:48:23+00:00",
+        "minuti_finora": 35.8
       }
     },
     "IT*PLN*EE006443*2": {
-      "n_osservazioni": 5714,
+      "n_osservazioni": 5737,
       "profilo_orario": [
         {
           "ora": 0,
-          "quota_charging": 4.9
+          "quota_charging": 4.8
         },
         {
           "ora": 1,
@@ -5143,15 +5131,15 @@
         },
         {
           "ora": 8,
-          "quota_charging": 32.7
+          "quota_charging": 33.8
         },
         {
           "ora": 9,
-          "quota_charging": 36.2
+          "quota_charging": 35.8
         },
         {
           "ora": 10,
-          "quota_charging": 37.4
+          "quota_charging": 38.0
         },
         {
           "ora": 11,
@@ -5183,11 +5171,11 @@
         },
         {
           "ora": 18,
-          "quota_charging": 28.3
+          "quota_charging": 30.3
         },
         {
           "ora": 19,
-          "quota_charging": 25.1
+          "quota_charging": 25.3
         },
         {
           "ora": 20,
@@ -5208,34 +5196,30 @@
       ],
       "giorno_settimana_piu_usato": {
         "giorno": "sabato",
-        "quota_charging": 31.9
+        "quota_charging": 32.8
       },
-      "n_sessioni": 189,
-      "durata_media_minuti": 36.1,
+      "n_sessioni": 192,
+      "durata_media_minuti": 36.2,
       "giorno_record": {
         "data": "2026-08-22",
         "minuti_ricarica_totali": 250.1
       },
-      "ultimo_uso": "2026-11-28T10:41:11+00:00",
-      "energia_totale_kwh_stimata": 2342.46,
-      "energia_oggi_kwh": null,
+      "ultimo_uso": "2026-11-29T08:48:23+00:00",
+      "energia_totale_kwh_stimata": 2389.75,
+      "energia_oggi_kwh": 7.55,
       "veicoli_serviti": {
-        "ultima_ora": 0,
-        "ultime_24h": 0,
-        "ultimi_7_giorni": 11,
-        "ultimi_30_giorni": 33
+        "ultima_ora": 1,
+        "ultime_24h": 3,
+        "ultimi_7_giorni": 13,
+        "ultimi_30_giorni": 36
       },
       "indirizzo": "Via del Travai",
       "cpo": "BEC",
       "lat": 46.064568,
-      "lon": 11.119838,
-      "sessione_in_corso": {
-        "da": "2026-11-28T10:00:04+00:00",
-        "minuti_finora": 41.1
-      }
+      "lon": 11.119838
     },
     "IT*PLN*EE006452*1": {
-      "n_osservazioni": 5714,
+      "n_osservazioni": 5737,
       "profilo_orario": [
         {
           "ora": 0,
@@ -5311,7 +5295,7 @@
         },
         {
           "ora": 18,
-          "quota_charging": 12.2
+          "quota_charging": 12.5
         },
         {
           "ora": 19,
@@ -5338,20 +5322,20 @@
         "giorno": "mercoledì",
         "quota_charging": 7.7
       },
-      "n_sessioni": 51,
-      "durata_media_minuti": 34.0,
+      "n_sessioni": 52,
+      "durata_media_minuti": 33.4,
       "giorno_record": {
         "data": "2026-08-12",
         "minuti_ricarica_totali": 182.4
       },
-      "ultimo_uso": "2026-11-21T18:00:19+00:00",
-      "energia_totale_kwh_stimata": 539.68,
+      "ultimo_uso": "2026-11-28T18:15:06+00:00",
+      "energia_totale_kwh_stimata": 541.58,
       "energia_oggi_kwh": null,
       "veicoli_serviti": {
         "ultima_ora": 0,
-        "ultime_24h": 0,
+        "ultime_24h": 1,
         "ultimi_7_giorni": 1,
-        "ultimi_30_giorni": 7
+        "ultimi_30_giorni": 5
       },
       "indirizzo": "Via delle Sugarine",
       "cpo": "BEC",
@@ -5359,7 +5343,7 @@
       "lon": 11.116816
     },
     "IT*PLN*EE006452*2": {
-      "n_osservazioni": 5714,
+      "n_osservazioni": 5737,
       "profilo_orario": [
         {
           "ora": 0,
@@ -5395,11 +5379,11 @@
         },
         {
           "ora": 8,
-          "quota_charging": 2.3
+          "quota_charging": 2.2
         },
         {
           "ora": 9,
-          "quota_charging": 5.4
+          "quota_charging": 5.3
         },
         {
           "ora": 10,
@@ -5435,7 +5419,7 @@
         },
         {
           "ora": 18,
-          "quota_charging": 4.2
+          "quota_charging": 4.1
         },
         {
           "ora": 19,
@@ -5483,7 +5467,7 @@
       "lon": 11.116816
     },
     "IT*PLN*EE007293*1": {
-      "n_osservazioni": 5714,
+      "n_osservazioni": 5737,
       "profilo_orario": [
         {
           "ora": 0,
@@ -5523,11 +5507,11 @@
         },
         {
           "ora": 9,
-          "quota_charging": 5.4
+          "quota_charging": 5.3
         },
         {
           "ora": 10,
-          "quota_charging": 5.8
+          "quota_charging": 5.7
         },
         {
           "ora": 11,
@@ -5559,11 +5543,11 @@
         },
         {
           "ora": 18,
-          "quota_charging": 3.9
+          "quota_charging": 6.6
         },
         {
           "ora": 19,
-          "quota_charging": 8.8
+          "quota_charging": 9.1
         },
         {
           "ora": 20,
@@ -5586,20 +5570,20 @@
         "giorno": "giovedì",
         "quota_charging": 8.1
       },
-      "n_sessioni": 43,
-      "durata_media_minuti": 33.7,
+      "n_sessioni": 44,
+      "durata_media_minuti": 34.2,
       "giorno_record": {
         "data": "2026-08-20",
         "minuti_ricarica_totali": 117.4
       },
-      "ultimo_uso": "2026-11-25T13:19:54+00:00",
-      "energia_totale_kwh_stimata": 385.33,
+      "ultimo_uso": "2026-11-28T19:01:05+00:00",
+      "energia_totale_kwh_stimata": 404.2,
       "energia_oggi_kwh": null,
       "veicoli_serviti": {
         "ultima_ora": 0,
-        "ultime_24h": 0,
+        "ultime_24h": 1,
         "ultimi_7_giorni": 2,
-        "ultimi_30_giorni": 10
+        "ultimi_30_giorni": 11
       },
       "indirizzo": "Via Bartali",
       "cpo": "BEC",
@@ -5607,11 +5591,11 @@
       "lon": 11.124857
     },
     "IT*PLN*EE007293*2": {
-      "n_osservazioni": 5714,
+      "n_osservazioni": 5737,
       "profilo_orario": [
         {
           "ora": 0,
-          "quota_charging": 3.5
+          "quota_charging": 3.4
         },
         {
           "ora": 1,
@@ -5643,7 +5627,7 @@
         },
         {
           "ora": 8,
-          "quota_charging": 5.9
+          "quota_charging": 5.8
         },
         {
           "ora": 9,
@@ -5651,7 +5635,7 @@
         },
         {
           "ora": 10,
-          "quota_charging": 1.4
+          "quota_charging": 1.3
         },
         {
           "ora": 11,
@@ -5683,7 +5667,7 @@
         },
         {
           "ora": 18,
-          "quota_charging": 3.5
+          "quota_charging": 3.4
         },
         {
           "ora": 19,
@@ -5708,7 +5692,7 @@
       ],
       "giorno_settimana_piu_usato": {
         "giorno": "domenica",
-        "quota_charging": 8.2
+        "quota_charging": 8.1
       },
       "n_sessioni": 45,
       "durata_media_minuti": 31.9,
@@ -5722,7 +5706,7 @@
       "veicoli_serviti": {
         "ultima_ora": 0,
         "ultime_24h": 0,
-        "ultimi_7_giorni": 1,
+        "ultimi_7_giorni": 0,
         "ultimi_30_giorni": 7
       },
       "indirizzo": "Via Bartali",
@@ -5731,11 +5715,11 @@
       "lon": 11.124857
     },
     "IT*PLN*EE007295*1": {
-      "n_osservazioni": 5714,
+      "n_osservazioni": 5737,
       "profilo_orario": [
         {
           "ora": 0,
-          "quota_charging": 29.2
+          "quota_charging": 29.0
         },
         {
           "ora": 1,
@@ -5767,15 +5751,15 @@
         },
         {
           "ora": 8,
-          "quota_charging": 29.5
+          "quota_charging": 28.9
         },
         {
           "ora": 9,
-          "quota_charging": 35.6
+          "quota_charging": 35.2
         },
         {
           "ora": 10,
-          "quota_charging": 25.9
+          "quota_charging": 25.6
         },
         {
           "ora": 11,
@@ -5807,11 +5791,11 @@
         },
         {
           "ora": 18,
-          "quota_charging": 42.8
+          "quota_charging": 41.6
         },
         {
           "ora": 19,
-          "quota_charging": 39.7
+          "quota_charging": 39.5
         },
         {
           "ora": 20,
@@ -5847,7 +5831,7 @@
         "ultima_ora": 0,
         "ultime_24h": 0,
         "ultimi_7_giorni": 7,
-        "ultimi_30_giorni": 61
+        "ultimi_30_giorni": 60
       },
       "indirizzo": "Via Pranzelores",
       "cpo": "BEC",
@@ -5855,11 +5839,11 @@
       "lon": 11.118607
     },
     "IT*PLN*EE007295*2": {
-      "n_osservazioni": 5714,
+      "n_osservazioni": 5737,
       "profilo_orario": [
         {
           "ora": 0,
-          "quota_charging": 51.4
+          "quota_charging": 51.0
         },
         {
           "ora": 1,
@@ -5891,15 +5875,15 @@
         },
         {
           "ora": 8,
-          "quota_charging": 16.4
+          "quota_charging": 16.0
         },
         {
           "ora": 9,
-          "quota_charging": 18.3
+          "quota_charging": 18.0
         },
         {
           "ora": 10,
-          "quota_charging": 22.1
+          "quota_charging": 21.9
         },
         {
           "ora": 11,
@@ -5931,11 +5915,11 @@
         },
         {
           "ora": 18,
-          "quota_charging": 26.4
+          "quota_charging": 25.6
         },
         {
           "ora": 19,
-          "quota_charging": 28.8
+          "quota_charging": 28.7
         },
         {
           "ora": 20,
@@ -5970,8 +5954,8 @@
       "veicoli_serviti": {
         "ultima_ora": 0,
         "ultime_24h": 0,
-        "ultimi_7_giorni": 11,
-        "ultimi_30_giorni": 54
+        "ultimi_7_giorni": 10,
+        "ultimi_30_giorni": 53
       },
       "indirizzo": "Via Pranzelores",
       "cpo": "BEC",
@@ -5979,7 +5963,7 @@
       "lon": 11.118607
     },
     "IT*PLN*EE008040*1": {
-      "n_osservazioni": 5714,
+      "n_osservazioni": 5737,
       "profilo_orario": [
         {
           "ora": 0,
@@ -6015,15 +5999,15 @@
         },
         {
           "ora": 8,
-          "quota_charging": 21.8
+          "quota_charging": 21.3
         },
         {
           "ora": 9,
-          "quota_charging": 13.5
+          "quota_charging": 13.3
         },
         {
           "ora": 10,
-          "quota_charging": 9.5
+          "quota_charging": 10.1
         },
         {
           "ora": 11,
@@ -6055,11 +6039,11 @@
         },
         {
           "ora": 18,
-          "quota_charging": 12.2
+          "quota_charging": 11.9
         },
         {
           "ora": 19,
-          "quota_charging": 15.3
+          "quota_charging": 15.2
         },
         {
           "ora": 20,
@@ -6082,19 +6066,19 @@
         "giorno": "giovedì",
         "quota_charging": 18.9
       },
-      "n_sessioni": 120,
-      "durata_media_minuti": 33.1,
+      "n_sessioni": 121,
+      "durata_media_minuti": 32.9,
       "giorno_record": {
         "data": "2026-08-20",
         "minuti_ricarica_totali": 210.9
       },
-      "ultimo_uso": "2026-11-27T08:26:24+00:00",
-      "energia_totale_kwh_stimata": 1210.59,
+      "ultimo_uso": "2026-11-28T10:51:29+00:00",
+      "energia_totale_kwh_stimata": 1212.48,
       "energia_oggi_kwh": null,
       "veicoli_serviti": {
         "ultima_ora": 0,
-        "ultime_24h": 0,
-        "ultimi_7_giorni": 6,
+        "ultime_24h": 1,
+        "ultimi_7_giorni": 4,
         "ultimi_30_giorni": 33
       },
       "indirizzo": "Corso degli Alpini, 9",
@@ -6103,11 +6087,11 @@
       "lon": 11.118232
     },
     "IT*PLN*EE008040*2": {
-      "n_osservazioni": 5714,
+      "n_osservazioni": 5737,
       "profilo_orario": [
         {
           "ora": 0,
-          "quota_charging": 14.6
+          "quota_charging": 14.5
         },
         {
           "ora": 1,
@@ -6139,15 +6123,15 @@
         },
         {
           "ora": 8,
-          "quota_charging": 6.8
+          "quota_charging": 6.7
         },
         {
           "ora": 9,
-          "quota_charging": 11.1
+          "quota_charging": 10.9
         },
         {
           "ora": 10,
-          "quota_charging": 15.3
+          "quota_charging": 15.2
         },
         {
           "ora": 11,
@@ -6179,7 +6163,7 @@
         },
         {
           "ora": 18,
-          "quota_charging": 6.8
+          "quota_charging": 6.6
         },
         {
           "ora": 19,
@@ -6204,7 +6188,7 @@
       ],
       "giorno_settimana_piu_usato": {
         "giorno": "sabato",
-        "quota_charging": 12.4
+        "quota_charging": 12.2
       },
       "n_sessioni": 120,
       "durata_media_minuti": 34.2,
@@ -6227,7 +6211,7 @@
       "lon": 11.118232
     },
     "IT*PLN*EE008108*1": {
-      "n_osservazioni": 5714,
+      "n_osservazioni": 5737,
       "profilo_orario": [
         {
           "ora": 0,
@@ -6263,7 +6247,7 @@
         },
         {
           "ora": 8,
-          "quota_charging": 2.3
+          "quota_charging": 2.2
         },
         {
           "ora": 9,
@@ -6303,11 +6287,11 @@
         },
         {
           "ora": 18,
-          "quota_charging": 6.8
+          "quota_charging": 9.4
         },
         {
           "ora": 19,
-          "quota_charging": 1.4
+          "quota_charging": 1.7
         },
         {
           "ora": 20,
@@ -6330,20 +6314,20 @@
         "giorno": "martedì",
         "quota_charging": 8.0
       },
-      "n_sessioni": 32,
-      "durata_media_minuti": 29.1,
+      "n_sessioni": 33,
+      "durata_media_minuti": 29.9,
       "giorno_record": {
         "data": "2026-09-01",
         "minuti_ricarica_totali": 265.6
       },
-      "ultimo_uso": "2026-11-20T12:04:47+00:00",
-      "energia_totale_kwh_stimata": 268.35,
+      "ultimo_uso": "2026-11-28T19:01:05+00:00",
+      "energia_totale_kwh_stimata": 287.22,
       "energia_oggi_kwh": null,
       "veicoli_serviti": {
         "ultima_ora": 0,
-        "ultime_24h": 0,
-        "ultimi_7_giorni": 0,
-        "ultimi_30_giorni": 4
+        "ultime_24h": 1,
+        "ultimi_7_giorni": 1,
+        "ultimi_30_giorni": 5
       },
       "indirizzo": "Via Bettini",
       "cpo": "BEC",
@@ -6351,7 +6335,7 @@
       "lon": 11.134251
     },
     "IT*PLN*EE008108*2": {
-      "n_osservazioni": 5714,
+      "n_osservazioni": 5737,
       "profilo_orario": [
         {
           "ora": 0,
@@ -6387,7 +6371,7 @@
         },
         {
           "ora": 8,
-          "quota_charging": 2.3
+          "quota_charging": 2.2
         },
         {
           "ora": 9,
@@ -6427,7 +6411,7 @@
         },
         {
           "ora": 18,
-          "quota_charging": 10.6
+          "quota_charging": 10.3
         },
         {
           "ora": 19,
@@ -6475,7 +6459,7 @@
       "lon": 11.134251
     },
     "IT*PLN*EH000114*1": {
-      "n_osservazioni": 5714,
+      "n_osservazioni": 5737,
       "profilo_orario": [
         {
           "ora": 0,
@@ -6511,11 +6495,11 @@
         },
         {
           "ora": 8,
-          "quota_charging": 4.5
+          "quota_charging": 5.8
         },
         {
           "ora": 9,
-          "quota_charging": 6.0
+          "quota_charging": 5.9
         },
         {
           "ora": 10,
@@ -6551,7 +6535,7 @@
         },
         {
           "ora": 18,
-          "quota_charging": 4.5
+          "quota_charging": 4.4
         },
         {
           "ora": 19,
@@ -6578,20 +6562,20 @@
         "giorno": "venerdì",
         "quota_charging": 5.0
       },
-      "n_sessioni": 64,
-      "durata_media_minuti": 18.9,
+      "n_sessioni": 65,
+      "durata_media_minuti": 18.7,
       "giorno_record": {
         "data": "2026-09-18",
         "minuti_ricarica_totali": 87.0
       },
-      "ultimo_uso": "2026-11-27T08:26:24+00:00",
-      "energia_totale_kwh_stimata": 1762.51,
-      "energia_oggi_kwh": null,
+      "ultimo_uso": "2026-11-29T08:53:31+00:00",
+      "energia_totale_kwh_stimata": 1781.33,
+      "energia_oggi_kwh": 18.82,
       "veicoli_serviti": {
-        "ultima_ora": 0,
-        "ultime_24h": 0,
+        "ultima_ora": 1,
+        "ultime_24h": 1,
         "ultimi_7_giorni": 4,
-        "ultimi_30_giorni": 10
+        "ultimi_30_giorni": 11
       },
       "indirizzo": "Viale Verona, 210",
       "cpo": "BEC",
@@ -6599,11 +6583,11 @@
       "lon": 11.130874
     },
     "IT*PLN*EH000114*2": {
-      "n_osservazioni": 5714,
+      "n_osservazioni": 5737,
       "profilo_orario": [
         {
           "ora": 0,
-          "quota_charging": 4.2
+          "quota_charging": 4.1
         },
         {
           "ora": 1,
@@ -6635,11 +6619,11 @@
         },
         {
           "ora": 8,
-          "quota_charging": 9.5
+          "quota_charging": 9.3
         },
         {
           "ora": 9,
-          "quota_charging": 8.1
+          "quota_charging": 8.0
         },
         {
           "ora": 10,
@@ -6675,7 +6659,7 @@
         },
         {
           "ora": 18,
-          "quota_charging": 18.6
+          "quota_charging": 18.1
         },
         {
           "ora": 19,
@@ -6700,7 +6684,7 @@
       ],
       "giorno_settimana_piu_usato": {
         "giorno": "sabato",
-        "quota_charging": 13.4
+        "quota_charging": 13.2
       },
       "n_sessioni": 101,
       "durata_media_minuti": 28.6,
@@ -6710,10 +6694,10 @@
       },
       "ultimo_uso": "2026-11-28T10:30:55+00:00",
       "energia_totale_kwh_stimata": 4347.06,
-      "energia_oggi_kwh": 47.12,
+      "energia_oggi_kwh": null,
       "veicoli_serviti": {
-        "ultima_ora": 1,
-        "ultime_24h": 3,
+        "ultima_ora": 0,
+        "ultime_24h": 1,
         "ultimi_7_giorni": 6,
         "ultimi_30_giorni": 9
       },
@@ -6723,7 +6707,7 @@
       "lon": 11.130874
     },
     "IT*PLN*EH000114*3": {
-      "n_osservazioni": 5714,
+      "n_osservazioni": 5737,
       "profilo_orario": [
         {
           "ora": 0,
@@ -6759,15 +6743,15 @@
         },
         {
           "ora": 8,
-          "quota_charging": 11.4
+          "quota_charging": 11.1
         },
         {
           "ora": 9,
-          "quota_charging": 11.7
+          "quota_charging": 11.5
         },
         {
           "ora": 10,
-          "quota_charging": 10.2
+          "quota_charging": 10.1
         },
         {
           "ora": 11,
@@ -6799,7 +6783,7 @@
         },
         {
           "ora": 18,
-          "quota_charging": 3.9
+          "quota_charging": 3.8
         },
         {
           "ora": 19,
@@ -6847,7 +6831,7 @@
       "lon": 11.130874
     },
     "IT*PLN*EH000118*1": {
-      "n_osservazioni": 5714,
+      "n_osservazioni": 5737,
       "profilo_orario": [
         {
           "ora": 0,
@@ -6883,15 +6867,15 @@
         },
         {
           "ora": 8,
-          "quota_charging": 14.1
+          "quota_charging": 13.8
         },
         {
           "ora": 9,
-          "quota_charging": 8.7
+          "quota_charging": 8.6
         },
         {
           "ora": 10,
-          "quota_charging": 12.6
+          "quota_charging": 12.5
         },
         {
           "ora": 11,
@@ -6923,7 +6907,7 @@
         },
         {
           "ora": 18,
-          "quota_charging": 10.0
+          "quota_charging": 9.7
         },
         {
           "ora": 19,
@@ -6971,7 +6955,7 @@
       "lon": 11.121708
     },
     "IT*PLN*EH000118*2": {
-      "n_osservazioni": 5714,
+      "n_osservazioni": 5737,
       "profilo_orario": [
         {
           "ora": 0,
@@ -7007,15 +6991,15 @@
         },
         {
           "ora": 8,
-          "quota_charging": 6.4
+          "quota_charging": 6.2
         },
         {
           "ora": 9,
-          "quota_charging": 4.8
+          "quota_charging": 4.7
         },
         {
           "ora": 10,
-          "quota_charging": 10.2
+          "quota_charging": 10.1
         },
         {
           "ora": 11,
@@ -7047,7 +7031,7 @@
         },
         {
           "ora": 18,
-          "quota_charging": 1.3
+          "quota_charging": 1.2
         },
         {
           "ora": 19,
@@ -7086,7 +7070,7 @@
       "veicoli_serviti": {
         "ultima_ora": 0,
         "ultime_24h": 0,
-        "ultimi_7_giorni": 6,
+        "ultimi_7_giorni": 5,
         "ultimi_30_giorni": 12
       },
       "indirizzo": "Via del Brennero, 154",
@@ -7095,11 +7079,11 @@
       "lon": 11.121708
     },
     "IT*PLN*EH000118*3": {
-      "n_osservazioni": 5714,
+      "n_osservazioni": 5737,
       "profilo_orario": [
         {
           "ora": 0,
-          "quota_charging": 29.9
+          "quota_charging": 29.7
         },
         {
           "ora": 1,
@@ -7131,15 +7115,15 @@
         },
         {
           "ora": 8,
-          "quota_charging": 12.7
+          "quota_charging": 12.4
         },
         {
           "ora": 9,
-          "quota_charging": 9.9
+          "quota_charging": 9.8
         },
         {
           "ora": 10,
-          "quota_charging": 13.6
+          "quota_charging": 13.5
         },
         {
           "ora": 11,
@@ -7171,11 +7155,11 @@
         },
         {
           "ora": 18,
-          "quota_charging": 19.0
+          "quota_charging": 18.4
         },
         {
           "ora": 19,
-          "quota_charging": 15.3
+          "quota_charging": 15.2
         },
         {
           "ora": 20,
@@ -7206,10 +7190,10 @@
       },
       "ultimo_uso": "2026-11-28T01:21:20+00:00",
       "energia_totale_kwh_stimata": 1460.53,
-      "energia_oggi_kwh": 0.0,
+      "energia_oggi_kwh": null,
       "veicoli_serviti": {
         "ultima_ora": 0,
-        "ultime_24h": 1,
+        "ultime_24h": 0,
         "ultimi_7_giorni": 8,
         "ultimi_30_giorni": 13
       },
@@ -7219,7 +7203,7 @@
       "lon": 11.121708
     },
     "IT*PLN*EH001186*1": {
-      "n_osservazioni": 5714,
+      "n_osservazioni": 5737,
       "profilo_orario": [
         {
           "ora": 0,
@@ -7255,15 +7239,15 @@
         },
         {
           "ora": 8,
-          "quota_charging": 10.5
+          "quota_charging": 10.2
         },
         {
           "ora": 9,
-          "quota_charging": 6.0
+          "quota_charging": 5.9
         },
         {
           "ora": 10,
-          "quota_charging": 15.6
+          "quota_charging": 15.5
         },
         {
           "ora": 11,
@@ -7295,7 +7279,7 @@
         },
         {
           "ora": 18,
-          "quota_charging": 1.3
+          "quota_charging": 1.2
         },
         {
           "ora": 19,
@@ -7343,11 +7327,11 @@
       "lon": 11.123253
     },
     "IT*PLN*EH001186*2": {
-      "n_osservazioni": 5714,
+      "n_osservazioni": 5737,
       "profilo_orario": [
         {
           "ora": 0,
-          "quota_charging": 3.5
+          "quota_charging": 3.4
         },
         {
           "ora": 1,
@@ -7379,11 +7363,11 @@
         },
         {
           "ora": 8,
-          "quota_charging": 2.3
+          "quota_charging": 2.7
         },
         {
           "ora": 9,
-          "quota_charging": 7.8
+          "quota_charging": 8.9
         },
         {
           "ora": 10,
@@ -7419,11 +7403,11 @@
         },
         {
           "ora": 18,
-          "quota_charging": 3.5
+          "quota_charging": 4.1
         },
         {
           "ora": 19,
-          "quota_charging": 0.7
+          "quota_charging": 1.0
         },
         {
           "ora": 20,
@@ -7444,30 +7428,34 @@
       ],
       "giorno_settimana_piu_usato": {
         "giorno": "domenica",
-        "quota_charging": 10.2
+        "quota_charging": 10.7
       },
-      "n_sessioni": 57,
-      "durata_media_minuti": 27.4,
+      "n_sessioni": 58,
+      "durata_media_minuti": 27.0,
       "giorno_record": {
         "data": "2026-10-18",
         "minuti_ricarica_totali": 204.6
       },
-      "ultimo_uso": "2026-11-21T10:23:10+00:00",
-      "energia_totale_kwh_stimata": 2457.34,
+      "ultimo_uso": "2026-11-29T09:24:11+00:00",
+      "energia_totale_kwh_stimata": 2476.1,
       "energia_oggi_kwh": null,
       "veicoli_serviti": {
         "ultima_ora": 0,
-        "ultime_24h": 0,
-        "ultimi_7_giorni": 0,
-        "ultimi_30_giorni": 7
+        "ultime_24h": 1,
+        "ultimi_7_giorni": 1,
+        "ultimi_30_giorni": 8
       },
       "indirizzo": "Via Jacopo Aconcio",
       "cpo": "Plenitude On The Road S.r.l.",
       "lat": 46.074355,
-      "lon": 11.123253
+      "lon": 11.123253,
+      "sessione_in_corso": {
+        "da": "2026-11-29T08:53:31+00:00",
+        "minuti_finora": 30.7
+      }
     },
     "IT*PLN*EH001186*3": {
-      "n_osservazioni": 5714,
+      "n_osservazioni": 5737,
       "profilo_orario": [
         {
           "ora": 0,
@@ -7503,15 +7491,15 @@
         },
         {
           "ora": 8,
-          "quota_charging": 26.8
+          "quota_charging": 26.2
         },
         {
           "ora": 9,
-          "quota_charging": 37.1
+          "quota_charging": 36.7
         },
         {
           "ora": 10,
-          "quota_charging": 28.6
+          "quota_charging": 28.3
         },
         {
           "ora": 11,
@@ -7543,11 +7531,11 @@
         },
         {
           "ora": 18,
-          "quota_charging": 24.4
+          "quota_charging": 23.8
         },
         {
           "ora": 19,
-          "quota_charging": 11.2
+          "quota_charging": 11.1
         },
         {
           "ora": 20,
@@ -7582,8 +7570,8 @@
       "veicoli_serviti": {
         "ultima_ora": 0,
         "ultime_24h": 0,
-        "ultimi_7_giorni": 4,
-        "ultimi_30_giorni": 60
+        "ultimi_7_giorni": 2,
+        "ultimi_30_giorni": 59
       },
       "indirizzo": "Via Jacopo Aconcio",
       "cpo": "Plenitude On The Road S.r.l.",
@@ -7591,7 +7579,7 @@
       "lon": 11.123253
     },
     "IT*PLN*EH001740*1": {
-      "n_osservazioni": 5714,
+      "n_osservazioni": 5737,
       "profilo_orario": [
         {
           "ora": 0,
@@ -7627,11 +7615,11 @@
         },
         {
           "ora": 8,
-          "quota_charging": 3.2
+          "quota_charging": 3.1
         },
         {
           "ora": 9,
-          "quota_charging": 5.4
+          "quota_charging": 5.3
         },
         {
           "ora": 10,
@@ -7667,11 +7655,11 @@
         },
         {
           "ora": 18,
-          "quota_charging": 6.4
+          "quota_charging": 6.2
         },
         {
           "ora": 19,
-          "quota_charging": 8.5
+          "quota_charging": 8.4
         },
         {
           "ora": 20,
@@ -7707,7 +7695,7 @@
         "ultima_ora": 0,
         "ultime_24h": 0,
         "ultimi_7_giorni": 2,
-        "ultimi_30_giorni": 6
+        "ultimi_30_giorni": 5
       },
       "indirizzo": "Via Valnigra",
       "cpo": "BEC",
@@ -7715,7 +7703,7 @@
       "lon": 11.144943
     },
     "IT*PLN*EH001740*2": {
-      "n_osservazioni": 5714,
+      "n_osservazioni": 5737,
       "profilo_orario": [
         {
           "ora": 0,
@@ -7755,11 +7743,11 @@
         },
         {
           "ora": 9,
-          "quota_charging": 3.0
+          "quota_charging": 3.8
         },
         {
           "ora": 10,
-          "quota_charging": 3.1
+          "quota_charging": 3.0
         },
         {
           "ora": 11,
@@ -7791,7 +7779,7 @@
         },
         {
           "ora": 18,
-          "quota_charging": 3.9
+          "quota_charging": 3.8
         },
         {
           "ora": 19,
@@ -7816,7 +7804,7 @@
       ],
       "giorno_settimana_piu_usato": {
         "giorno": "domenica",
-        "quota_charging": 5.8
+        "quota_charging": 6.1
       },
       "n_sessioni": 35,
       "durata_media_minuti": 29.6,
@@ -7824,7 +7812,7 @@
         "data": "2026-08-29",
         "minuti_ricarica_totali": 97.1
       },
-      "ultimo_uso": "2026-11-17T04:29:06+00:00",
+      "ultimo_uso": "2026-11-29T09:24:11+00:00",
       "energia_totale_kwh_stimata": 1411.81,
       "energia_oggi_kwh": null,
       "veicoli_serviti": {
@@ -7836,10 +7824,14 @@
       "indirizzo": "Via Valnigra",
       "cpo": "BEC",
       "lat": 46.051339,
-      "lon": 11.144943
+      "lon": 11.144943,
+      "sessione_in_corso": {
+        "da": "2026-11-29T09:08:51+00:00",
+        "minuti_finora": 15.3
+      }
     },
     "IT*PLN*EH001740*3": {
-      "n_osservazioni": 5714,
+      "n_osservazioni": 5737,
       "profilo_orario": [
         {
           "ora": 0,
@@ -7875,15 +7867,15 @@
         },
         {
           "ora": 8,
-          "quota_charging": 3.6
+          "quota_charging": 5.8
         },
         {
           "ora": 9,
-          "quota_charging": 7.8
+          "quota_charging": 8.9
         },
         {
           "ora": 10,
-          "quota_charging": 8.5
+          "quota_charging": 8.4
         },
         {
           "ora": 11,
@@ -7915,11 +7907,11 @@
         },
         {
           "ora": 18,
-          "quota_charging": 10.0
+          "quota_charging": 9.7
         },
         {
           "ora": 19,
-          "quota_charging": 10.2
+          "quota_charging": 10.1
         },
         {
           "ora": 20,
@@ -7940,7 +7932,7 @@
       ],
       "giorno_settimana_piu_usato": {
         "giorno": "domenica",
-        "quota_charging": 28.7
+        "quota_charging": 29.3
       },
       "n_sessioni": 87,
       "durata_media_minuti": 38.6,
@@ -7948,7 +7940,7 @@
         "data": "2026-08-09",
         "minuti_ricarica_totali": 654.2
       },
-      "ultimo_uso": "2026-11-26T15:42:44+00:00",
+      "ultimo_uso": "2026-11-29T09:24:11+00:00",
       "energia_totale_kwh_stimata": 981.95,
       "energia_oggi_kwh": null,
       "veicoli_serviti": {
@@ -7960,10 +7952,14 @@
       "indirizzo": "Via Valnigra",
       "cpo": "BEC",
       "lat": 46.051339,
-      "lon": 11.144943
+      "lon": 11.144943,
+      "sessione_in_corso": {
+        "da": "2026-11-29T08:27:55+00:00",
+        "minuti_finora": 56.3
+      }
     },
     "IT*PLN*EH003148*1": {
-      "n_osservazioni": 5714,
+      "n_osservazioni": 5737,
       "profilo_orario": [
         {
           "ora": 0,
@@ -7999,15 +7995,15 @@
         },
         {
           "ora": 8,
-          "quota_charging": 10.9
+          "quota_charging": 12.4
         },
         {
           "ora": 9,
-          "quota_charging": 5.4
+          "quota_charging": 6.5
         },
         {
           "ora": 10,
-          "quota_charging": 9.5
+          "quota_charging": 9.4
         },
         {
           "ora": 11,
@@ -8039,7 +8035,7 @@
         },
         {
           "ora": 18,
-          "quota_charging": 12.5
+          "quota_charging": 13.4
         },
         {
           "ora": 19,
@@ -8066,32 +8062,36 @@
         "giorno": "lunedì",
         "quota_charging": 10.5
       },
-      "n_sessioni": 96,
-      "durata_media_minuti": 23.6,
+      "n_sessioni": 97,
+      "durata_media_minuti": 23.5,
       "giorno_record": {
         "data": "2026-09-19",
         "minuti_ricarica_totali": 97.3
       },
-      "ultimo_uso": "2026-11-27T18:18:51+00:00",
-      "energia_totale_kwh_stimata": 3208.41,
+      "ultimo_uso": "2026-11-29T09:24:11+00:00",
+      "energia_totale_kwh_stimata": 3236.55,
       "energia_oggi_kwh": null,
       "veicoli_serviti": {
         "ultima_ora": 0,
         "ultime_24h": 1,
         "ultimi_7_giorni": 3,
-        "ultimi_30_giorni": 15
+        "ultimi_30_giorni": 16
       },
       "indirizzo": "Via Grazioli",
       "cpo": "BEC",
       "lat": 46.067292,
-      "lon": 11.128719
+      "lon": 11.128719,
+      "sessione_in_corso": {
+        "da": "2026-11-29T08:33:04+00:00",
+        "minuti_finora": 51.1
+      }
     },
     "IT*PLN*EH003148*2": {
-      "n_osservazioni": 5714,
+      "n_osservazioni": 5737,
       "profilo_orario": [
         {
           "ora": 0,
-          "quota_charging": 4.2
+          "quota_charging": 4.1
         },
         {
           "ora": 1,
@@ -8123,15 +8123,15 @@
         },
         {
           "ora": 8,
-          "quota_charging": 3.6
+          "quota_charging": 5.8
         },
         {
           "ora": 9,
-          "quota_charging": 14.1
+          "quota_charging": 14.8
         },
         {
           "ora": 10,
-          "quota_charging": 7.1
+          "quota_charging": 7.7
         },
         {
           "ora": 11,
@@ -8163,7 +8163,7 @@
         },
         {
           "ora": 18,
-          "quota_charging": 11.9
+          "quota_charging": 12.8
         },
         {
           "ora": 19,
@@ -8190,20 +8190,20 @@
         "giorno": "martedì",
         "quota_charging": 9.8
       },
-      "n_sessioni": 89,
-      "durata_media_minuti": 26.6,
+      "n_sessioni": 92,
+      "durata_media_minuti": 26.5,
       "giorno_record": {
         "data": "2026-09-08",
         "minuti_ricarica_totali": 163.7
       },
-      "ultimo_uso": "2026-11-20T12:04:47+00:00",
-      "energia_totale_kwh_stimata": 3656.57,
-      "energia_oggi_kwh": null,
+      "ultimo_uso": "2026-11-29T09:14:00+00:00",
+      "energia_totale_kwh_stimata": 3787.87,
+      "energia_oggi_kwh": 84.49,
       "veicoli_serviti": {
-        "ultima_ora": 0,
-        "ultime_24h": 0,
-        "ultimi_7_giorni": 0,
-        "ultimi_30_giorni": 17
+        "ultima_ora": 1,
+        "ultime_24h": 3,
+        "ultimi_7_giorni": 3,
+        "ultimi_30_giorni": 15
       },
       "indirizzo": "Via Grazioli",
       "cpo": "BEC",
@@ -8211,11 +8211,11 @@
       "lon": 11.128719
     },
     "IT*PLN*EH003148*3": {
-      "n_osservazioni": 5714,
+      "n_osservazioni": 5737,
       "profilo_orario": [
         {
           "ora": 0,
-          "quota_charging": 4.2
+          "quota_charging": 4.1
         },
         {
           "ora": 1,
@@ -8247,15 +8247,15 @@
         },
         {
           "ora": 8,
-          "quota_charging": 30.0
+          "quota_charging": 29.3
         },
         {
           "ora": 9,
-          "quota_charging": 30.8
+          "quota_charging": 30.5
         },
         {
           "ora": 10,
-          "quota_charging": 37.1
+          "quota_charging": 36.7
         },
         {
           "ora": 11,
@@ -8287,11 +8287,11 @@
         },
         {
           "ora": 18,
-          "quota_charging": 28.9
+          "quota_charging": 28.4
         },
         {
           "ora": 19,
-          "quota_charging": 23.1
+          "quota_charging": 23.0
         },
         {
           "ora": 20,
@@ -8314,20 +8314,20 @@
         "giorno": "venerdì",
         "quota_charging": 26.5
       },
-      "n_sessioni": 219,
+      "n_sessioni": 220,
       "durata_media_minuti": 34.9,
       "giorno_record": {
         "data": "2026-08-24",
         "minuti_ricarica_totali": 570.1
       },
-      "ultimo_uso": "2026-11-28T10:15:30+00:00",
+      "ultimo_uso": "2026-11-28T18:20:13+00:00",
       "energia_totale_kwh_stimata": 2281.7,
-      "energia_oggi_kwh": 5.7,
+      "energia_oggi_kwh": null,
       "veicoli_serviti": {
-        "ultima_ora": 1,
-        "ultime_24h": 3,
+        "ultima_ora": 0,
+        "ultime_24h": 2,
         "ultimi_7_giorni": 9,
-        "ultimi_30_giorni": 40
+        "ultimi_30_giorni": 39
       },
       "indirizzo": "Via Grazioli",
       "cpo": "BEC",
@@ -8335,11 +8335,11 @@
       "lon": 11.128719
     },
     "IT*PLN*EH003152*1": {
-      "n_osservazioni": 5714,
+      "n_osservazioni": 5737,
       "profilo_orario": [
         {
           "ora": 0,
-          "quota_charging": 4.2
+          "quota_charging": 4.1
         },
         {
           "ora": 1,
@@ -8371,11 +8371,11 @@
         },
         {
           "ora": 8,
-          "quota_charging": 11.4
+          "quota_charging": 11.1
         },
         {
           "ora": 9,
-          "quota_charging": 13.8
+          "quota_charging": 13.9
         },
         {
           "ora": 10,
@@ -8411,7 +8411,7 @@
         },
         {
           "ora": 18,
-          "quota_charging": 5.5
+          "quota_charging": 5.3
         },
         {
           "ora": 19,
@@ -8438,20 +8438,20 @@
         "giorno": "martedì",
         "quota_charging": 18.1
       },
-      "n_sessioni": 99,
+      "n_sessioni": 100,
       "durata_media_minuti": 32.7,
       "giorno_record": {
         "data": "2026-08-19",
         "minuti_ricarica_totali": 594.8
       },
-      "ultimo_uso": "2026-11-27T18:23:59+00:00",
+      "ultimo_uso": "2026-11-29T09:08:51+00:00",
       "energia_totale_kwh_stimata": 4674.98,
-      "energia_oggi_kwh": null,
+      "energia_oggi_kwh": 0.0,
       "veicoli_serviti": {
-        "ultima_ora": 0,
+        "ultima_ora": 1,
         "ultime_24h": 1,
-        "ultimi_7_giorni": 1,
-        "ultimi_30_giorni": 13
+        "ultimi_7_giorni": 2,
+        "ultimi_30_giorni": 14
       },
       "indirizzo": "Via Carlo e Valeria Jülg, 11-1",
       "cpo": "BEC",
@@ -8459,7 +8459,7 @@
       "lon": 11.142221
     },
     "IT*PLN*EH003152*2": {
-      "n_osservazioni": 5714,
+      "n_osservazioni": 5737,
       "profilo_orario": [
         {
           "ora": 0,
@@ -8495,7 +8495,7 @@
         },
         {
           "ora": 8,
-          "quota_charging": 4.1
+          "quota_charging": 4.0
         },
         {
           "ora": 9,
@@ -8503,7 +8503,7 @@
         },
         {
           "ora": 10,
-          "quota_charging": 2.4
+          "quota_charging": 2.7
         },
         {
           "ora": 11,
@@ -8535,7 +8535,7 @@
         },
         {
           "ora": 18,
-          "quota_charging": 4.2
+          "quota_charging": 4.1
         },
         {
           "ora": 19,
@@ -8560,34 +8560,30 @@
       ],
       "giorno_settimana_piu_usato": {
         "giorno": "domenica",
-        "quota_charging": 3.4
+        "quota_charging": 3.3
       },
-      "n_sessioni": 26,
-      "durata_media_minuti": 21.6,
+      "n_sessioni": 27,
+      "durata_media_minuti": 22.3,
       "giorno_record": {
         "data": "2026-10-24",
         "minuti_ricarica_totali": 51.4
       },
-      "ultimo_uso": "2026-11-28T10:41:11+00:00",
-      "energia_totale_kwh_stimata": 751.55,
+      "ultimo_uso": "2026-11-28T10:46:21+00:00",
+      "energia_totale_kwh_stimata": 817.55,
       "energia_oggi_kwh": null,
       "veicoli_serviti": {
         "ultima_ora": 0,
-        "ultime_24h": 0,
-        "ultimi_7_giorni": 1,
-        "ultimi_30_giorni": 8
+        "ultime_24h": 1,
+        "ultimi_7_giorni": 2,
+        "ultimi_30_giorni": 9
       },
       "indirizzo": "Via Carlo e Valeria Jülg, 11-1",
       "cpo": "BEC",
       "lat": 46.07705,
-      "lon": 11.142221,
-      "sessione_in_corso": {
-        "da": "2026-11-28T10:10:21+00:00",
-        "minuti_finora": 30.8
-      }
+      "lon": 11.142221
     },
     "IT*PLN*EH003152*3": {
-      "n_osservazioni": 5714,
+      "n_osservazioni": 5737,
       "profilo_orario": [
         {
           "ora": 0,
@@ -8623,15 +8619,15 @@
         },
         {
           "ora": 8,
-          "quota_charging": 7.3
+          "quota_charging": 7.1
         },
         {
           "ora": 9,
-          "quota_charging": 7.2
+          "quota_charging": 8.0
         },
         {
           "ora": 10,
-          "quota_charging": 6.8
+          "quota_charging": 6.7
         },
         {
           "ora": 11,
@@ -8663,11 +8659,11 @@
         },
         {
           "ora": 18,
-          "quota_charging": 19.9
+          "quota_charging": 19.4
         },
         {
           "ora": 19,
-          "quota_charging": 15.3
+          "quota_charging": 15.2
         },
         {
           "ora": 20,
@@ -8688,7 +8684,7 @@
       ],
       "giorno_settimana_piu_usato": {
         "giorno": "domenica",
-        "quota_charging": 11.6
+        "quota_charging": 11.8
       },
       "n_sessioni": 71,
       "durata_media_minuti": 37.1,
@@ -8696,7 +8692,7 @@
         "data": "2026-08-14",
         "minuti_ricarica_totali": 120.0
       },
-      "ultimo_uso": "2026-11-22T11:47:38+00:00",
+      "ultimo_uso": "2026-11-29T09:24:11+00:00",
       "energia_totale_kwh_stimata": 862.29,
       "energia_oggi_kwh": null,
       "veicoli_serviti": {
@@ -8708,10 +8704,14 @@
       "indirizzo": "Via Carlo e Valeria Jülg, 11-1",
       "cpo": "BEC",
       "lat": 46.07705,
-      "lon": 11.142221
+      "lon": 11.142221,
+      "sessione_in_corso": {
+        "da": "2026-11-29T09:08:51+00:00",
+        "minuti_finora": 15.3
+      }
     },
     "IT*PLN*EH003157*1": {
-      "n_osservazioni": 5714,
+      "n_osservazioni": 5737,
       "profilo_orario": [
         {
           "ora": 0,
@@ -8787,7 +8787,7 @@
         },
         {
           "ora": 18,
-          "quota_charging": 1.3
+          "quota_charging": 1.2
         },
         {
           "ora": 19,
@@ -8835,7 +8835,7 @@
       "lon": 11.131209
     },
     "IT*PLN*EH003157*2": {
-      "n_osservazioni": 5714,
+      "n_osservazioni": 5737,
       "profilo_orario": [
         {
           "ora": 0,
@@ -8875,7 +8875,7 @@
         },
         {
           "ora": 9,
-          "quota_charging": 8.4
+          "quota_charging": 8.3
         },
         {
           "ora": 10,
@@ -8911,7 +8911,7 @@
         },
         {
           "ora": 18,
-          "quota_charging": 6.8
+          "quota_charging": 6.6
         },
         {
           "ora": 19,
@@ -8936,7 +8936,7 @@
       ],
       "giorno_settimana_piu_usato": {
         "giorno": "sabato",
-        "quota_charging": 17.7
+        "quota_charging": 17.4
       },
       "n_sessioni": 90,
       "durata_media_minuti": 30.3,
@@ -8946,9 +8946,9 @@
       },
       "ultimo_uso": "2026-11-28T10:36:03+00:00",
       "energia_totale_kwh_stimata": 4054.83,
-      "energia_oggi_kwh": 18.85,
+      "energia_oggi_kwh": null,
       "veicoli_serviti": {
-        "ultima_ora": 1,
+        "ultima_ora": 0,
         "ultime_24h": 1,
         "ultimi_7_giorni": 2,
         "ultimi_30_giorni": 8
@@ -8959,7 +8959,7 @@
       "lon": 11.131209
     },
     "IT*PLN*EH003157*3": {
-      "n_osservazioni": 5714,
+      "n_osservazioni": 5737,
       "profilo_orario": [
         {
           "ora": 0,
@@ -8995,11 +8995,11 @@
         },
         {
           "ora": 8,
-          "quota_charging": 16.8
+          "quota_charging": 16.4
         },
         {
           "ora": 9,
-          "quota_charging": 9.3
+          "quota_charging": 9.2
         },
         {
           "ora": 10,
@@ -9035,11 +9035,11 @@
         },
         {
           "ora": 18,
-          "quota_charging": 11.3
+          "quota_charging": 13.8
         },
         {
           "ora": 19,
-          "quota_charging": 14.6
+          "quota_charging": 14.9
         },
         {
           "ora": 20,
@@ -9060,22 +9060,22 @@
       ],
       "giorno_settimana_piu_usato": {
         "giorno": "sabato",
-        "quota_charging": 19.2
+        "quota_charging": 20.0
       },
-      "n_sessioni": 74,
-      "durata_media_minuti": 35.9,
+      "n_sessioni": 75,
+      "durata_media_minuti": 36.1,
       "giorno_record": {
         "data": "2026-08-08",
         "minuti_ricarica_totali": 376.8
       },
-      "ultimo_uso": "2026-11-14T17:16:22+00:00",
-      "energia_totale_kwh_stimata": 860.41,
+      "ultimo_uso": "2026-11-28T19:01:05+00:00",
+      "energia_totale_kwh_stimata": 879.28,
       "energia_oggi_kwh": null,
       "veicoli_serviti": {
         "ultima_ora": 0,
-        "ultime_24h": 0,
-        "ultimi_7_giorni": 0,
-        "ultimi_30_giorni": 3
+        "ultime_24h": 1,
+        "ultimi_7_giorni": 1,
+        "ultimi_30_giorni": 4
       },
       "indirizzo": "Via della Torre Franca",
       "cpo": "BEC",
@@ -9083,11 +9083,11 @@
       "lon": 11.131209
     },
     "IT*PLN*EH003158*1": {
-      "n_osservazioni": 5714,
+      "n_osservazioni": 5737,
       "profilo_orario": [
         {
           "ora": 0,
-          "quota_charging": 4.9
+          "quota_charging": 4.8
         },
         {
           "ora": 1,
@@ -9119,15 +9119,15 @@
         },
         {
           "ora": 8,
-          "quota_charging": 9.5
+          "quota_charging": 9.3
         },
         {
           "ora": 9,
-          "quota_charging": 5.4
+          "quota_charging": 5.3
         },
         {
           "ora": 10,
-          "quota_charging": 6.5
+          "quota_charging": 6.4
         },
         {
           "ora": 11,
@@ -9159,7 +9159,7 @@
         },
         {
           "ora": 18,
-          "quota_charging": 3.9
+          "quota_charging": 3.8
         },
         {
           "ora": 19,
@@ -9184,7 +9184,7 @@
       ],
       "giorno_settimana_piu_usato": {
         "giorno": "sabato",
-        "quota_charging": 11.1
+        "quota_charging": 11.0
       },
       "n_sessioni": 45,
       "durata_media_minuti": 33.4,
@@ -9194,11 +9194,11 @@
       },
       "ultimo_uso": "2026-11-28T10:20:38+00:00",
       "energia_totale_kwh_stimata": 2326.87,
-      "energia_oggi_kwh": 37.71,
+      "energia_oggi_kwh": null,
       "veicoli_serviti": {
-        "ultima_ora": 1,
+        "ultima_ora": 0,
         "ultime_24h": 1,
-        "ultimi_7_giorni": 2,
+        "ultimi_7_giorni": 1,
         "ultimi_30_giorni": 7
       },
       "indirizzo": "Piazzale Lionello Groff 3",
@@ -9207,7 +9207,7 @@
       "lon": 11.112965
     },
     "IT*PLN*EH003158*2": {
-      "n_osservazioni": 5714,
+      "n_osservazioni": 5737,
       "profilo_orario": [
         {
           "ora": 0,
@@ -9243,7 +9243,7 @@
         },
         {
           "ora": 8,
-          "quota_charging": 0.5
+          "quota_charging": 0.4
         },
         {
           "ora": 9,
@@ -9251,7 +9251,7 @@
         },
         {
           "ora": 10,
-          "quota_charging": 4.1
+          "quota_charging": 5.1
         },
         {
           "ora": 11,
@@ -9283,7 +9283,7 @@
         },
         {
           "ora": 18,
-          "quota_charging": 7.1
+          "quota_charging": 6.9
         },
         {
           "ora": 19,
@@ -9308,38 +9308,34 @@
       ],
       "giorno_settimana_piu_usato": {
         "giorno": "sabato",
-        "quota_charging": 4.3
+        "quota_charging": 4.6
       },
-      "n_sessioni": 25,
-      "durata_media_minuti": 24.4,
+      "n_sessioni": 26,
+      "durata_media_minuti": 25.8,
       "giorno_record": {
-        "data": "2026-11-10",
-        "minuti_ricarica_totali": 56.4
+        "data": "2026-11-28",
+        "minuti_ricarica_totali": 56.5
       },
-      "ultimo_uso": "2026-11-28T10:41:11+00:00",
-      "energia_totale_kwh_stimata": 938.01,
+      "ultimo_uso": "2026-11-28T10:56:37+00:00",
+      "energia_totale_kwh_stimata": 1041.68,
       "energia_oggi_kwh": null,
       "veicoli_serviti": {
         "ultima_ora": 0,
-        "ultime_24h": 0,
+        "ultime_24h": 1,
         "ultimi_7_giorni": 2,
-        "ultimi_30_giorni": 8
+        "ultimi_30_giorni": 9
       },
       "indirizzo": "Piazzale Lionello Groff 3",
       "cpo": "BEC",
       "lat": 46.107521,
-      "lon": 11.112965,
-      "sessione_in_corso": {
-        "da": "2026-11-28T10:00:04+00:00",
-        "minuti_finora": 41.1
-      }
+      "lon": 11.112965
     },
     "IT*PLN*EH003158*3": {
-      "n_osservazioni": 5714,
+      "n_osservazioni": 5737,
       "profilo_orario": [
         {
           "ora": 0,
-          "quota_charging": 54.9
+          "quota_charging": 54.5
         },
         {
           "ora": 1,
@@ -9371,15 +9367,15 @@
         },
         {
           "ora": 8,
-          "quota_charging": 14.5
+          "quota_charging": 14.2
         },
         {
           "ora": 9,
-          "quota_charging": 9.6
+          "quota_charging": 9.5
         },
         {
           "ora": 10,
-          "quota_charging": 13.3
+          "quota_charging": 13.1
         },
         {
           "ora": 11,
@@ -9411,11 +9407,11 @@
         },
         {
           "ora": 18,
-          "quota_charging": 49.8
+          "quota_charging": 48.4
         },
         {
           "ora": 19,
-          "quota_charging": 60.0
+          "quota_charging": 59.8
         },
         {
           "ora": 20,
@@ -9436,7 +9432,7 @@
       ],
       "giorno_settimana_piu_usato": {
         "giorno": "domenica",
-        "quota_charging": 35.3
+        "quota_charging": 34.9
       },
       "n_sessioni": 367,
       "durata_media_minuti": 37.0,
@@ -9459,7 +9455,7 @@
       "lon": 11.112965
     },
     "IT*PWY*EA0198*01*01": {
-      "n_osservazioni": 5020,
+      "n_osservazioni": 5043,
       "profilo_orario": [
         {
           "ora": 0,
@@ -9560,7 +9556,7 @@
       ],
       "giorno_settimana_piu_usato": {
         "giorno": "domenica",
-        "quota_charging": 12.4
+        "quota_charging": 12.3
       },
       "n_sessioni": 16,
       "durata_media_minuti": 52.8,
@@ -9583,11 +9579,11 @@
       "lon": 11.124178
     },
     "IT*PWY*EA0198*01*02": {
-      "n_osservazioni": 5020,
+      "n_osservazioni": 5043,
       "profilo_orario": [
         {
           "ora": 0,
-          "quota_charging": 3.8
+          "quota_charging": 3.7
         },
         {
           "ora": 1,
@@ -9619,7 +9615,7 @@
         },
         {
           "ora": 8,
-          "quota_charging": 4.6
+          "quota_charging": 4.5
         },
         {
           "ora": 9,
@@ -9659,11 +9655,11 @@
         },
         {
           "ora": 18,
-          "quota_charging": 3.6
+          "quota_charging": 3.5
         },
         {
           "ora": 19,
-          "quota_charging": 0.8
+          "quota_charging": 0.7
         },
         {
           "ora": 20,
@@ -9707,7 +9703,7 @@
       "lon": 11.124178
     },
     "IT*PWY*EC0125*01*01": {
-      "n_osservazioni": 5020,
+      "n_osservazioni": 5043,
       "profilo_orario": [
         {
           "ora": 0,
@@ -9825,7 +9821,7 @@
       "lon": 11.114453
     },
     "IT*PWY*EC0125*01*02": {
-      "n_osservazioni": 5020,
+      "n_osservazioni": 5043,
       "profilo_orario": [
         {
           "ora": 0,
@@ -9943,7 +9939,7 @@
       "lon": 11.114453
     },
     "IT*TSL*E0C4VTM": {
-      "n_osservazioni": 5714,
+      "n_osservazioni": 5737,
       "profilo_orario": [
         {
           "ora": 0,
@@ -10061,7 +10057,7 @@
       "lon": 11.058439
     },
     "IT*TSL*E0C4WN5": {
-      "n_osservazioni": 5714,
+      "n_osservazioni": 5737,
       "profilo_orario": [
         {
           "ora": 0,
@@ -10179,7 +10175,7 @@
       "lon": 11.121669
     },
     "IT*TSL*E0DYERF": {
-      "n_osservazioni": 5714,
+      "n_osservazioni": 5737,
       "profilo_orario": [
         {
           "ora": 0,
@@ -10297,7 +10293,7 @@
       "lon": 11.121669
     },
     "IT*TSL*E0DYGIP": {
-      "n_osservazioni": 5714,
+      "n_osservazioni": 5737,
       "profilo_orario": [
         {
           "ora": 0,
@@ -10415,7 +10411,7 @@
       "lon": 11.058439
     },
     "IT*TSL*E0DYGIQ": {
-      "n_osservazioni": 5714,
+      "n_osservazioni": 5737,
       "profilo_orario": [
         {
           "ora": 0,
@@ -10533,7 +10529,7 @@
       "lon": 11.058439
     },
     "IT*TSL*E0DYGIR": {
-      "n_osservazioni": 5714,
+      "n_osservazioni": 5737,
       "profilo_orario": [
         {
           "ora": 0,
@@ -10651,7 +10647,7 @@
       "lon": 11.058439
     },
     "IT*TSL*EA4RQEH": {
-      "n_osservazioni": 5714,
+      "n_osservazioni": 5737,
       "profilo_orario": [
         {
           "ora": 0,
@@ -10687,15 +10683,15 @@
         },
         {
           "ora": 8,
-          "quota_charging": 20.0
+          "quota_charging": 19.6
         },
         {
           "ora": 9,
-          "quota_charging": 24.9
+          "quota_charging": 24.6
         },
         {
           "ora": 10,
-          "quota_charging": 27.6
+          "quota_charging": 27.3
         },
         {
           "ora": 11,
@@ -10727,11 +10723,11 @@
         },
         {
           "ora": 18,
-          "quota_charging": 8.7
+          "quota_charging": 8.4
         },
         {
           "ora": 19,
-          "quota_charging": 20.0
+          "quota_charging": 19.9
         },
         {
           "ora": 20,
@@ -10752,7 +10748,7 @@
       ],
       "giorno_settimana_piu_usato": {
         "giorno": "domenica",
-        "quota_charging": 22.8
+        "quota_charging": 22.6
       },
       "n_sessioni": 265,
       "durata_media_minuti": 21.4,
@@ -10775,11 +10771,11 @@
       "lon": 11.090941
     },
     "IT*TSL*EA4RR91": {
-      "n_osservazioni": 5714,
+      "n_osservazioni": 5737,
       "profilo_orario": [
         {
           "ora": 0,
-          "quota_charging": 13.9
+          "quota_charging": 13.8
         },
         {
           "ora": 1,
@@ -10811,15 +10807,15 @@
         },
         {
           "ora": 8,
-          "quota_charging": 29.5
+          "quota_charging": 28.9
         },
         {
           "ora": 9,
-          "quota_charging": 35.9
+          "quota_charging": 35.5
         },
         {
           "ora": 10,
-          "quota_charging": 28.2
+          "quota_charging": 27.9
         },
         {
           "ora": 11,
@@ -10851,11 +10847,11 @@
         },
         {
           "ora": 18,
-          "quota_charging": 19.0
+          "quota_charging": 18.4
         },
         {
           "ora": 19,
-          "quota_charging": 27.8
+          "quota_charging": 27.7
         },
         {
           "ora": 20,
@@ -10876,7 +10872,7 @@
       ],
       "giorno_settimana_piu_usato": {
         "giorno": "domenica",
-        "quota_charging": 29.2
+        "quota_charging": 28.9
       },
       "n_sessioni": 389,
       "durata_media_minuti": 20.3,
@@ -10899,11 +10895,11 @@
       "lon": 11.090941
     },
     "IT*TSL*EA4STCL": {
-      "n_osservazioni": 5714,
+      "n_osservazioni": 5737,
       "profilo_orario": [
         {
           "ora": 0,
-          "quota_charging": 13.2
+          "quota_charging": 13.1
         },
         {
           "ora": 1,
@@ -10935,15 +10931,15 @@
         },
         {
           "ora": 8,
-          "quota_charging": 36.4
+          "quota_charging": 35.6
         },
         {
           "ora": 9,
-          "quota_charging": 32.9
+          "quota_charging": 32.5
         },
         {
           "ora": 10,
-          "quota_charging": 28.9
+          "quota_charging": 28.6
         },
         {
           "ora": 11,
@@ -10975,11 +10971,11 @@
         },
         {
           "ora": 18,
-          "quota_charging": 20.3
+          "quota_charging": 19.7
         },
         {
           "ora": 19,
-          "quota_charging": 29.2
+          "quota_charging": 29.1
         },
         {
           "ora": 20,
@@ -11000,7 +10996,7 @@
       ],
       "giorno_settimana_piu_usato": {
         "giorno": "domenica",
-        "quota_charging": 32.2
+        "quota_charging": 31.9
       },
       "n_sessioni": 423,
       "durata_media_minuti": 19.5,
@@ -11023,7 +11019,7 @@
       "lon": 11.090941
     },
     "IT*TSL*EA4TAJR": {
-      "n_osservazioni": 5714,
+      "n_osservazioni": 5737,
       "profilo_orario": [
         {
           "ora": 0,
@@ -11059,15 +11055,15 @@
         },
         {
           "ora": 8,
-          "quota_charging": 26.4
+          "quota_charging": 25.8
         },
         {
           "ora": 9,
-          "quota_charging": 38.0
+          "quota_charging": 37.6
         },
         {
           "ora": 10,
-          "quota_charging": 28.2
+          "quota_charging": 27.9
         },
         {
           "ora": 11,
@@ -11099,7 +11095,7 @@
         },
         {
           "ora": 18,
-          "quota_charging": 25.7
+          "quota_charging": 25.0
         },
         {
           "ora": 19,
@@ -11124,7 +11120,7 @@
       ],
       "giorno_settimana_piu_usato": {
         "giorno": "sabato",
-        "quota_charging": 28.5
+        "quota_charging": 28.1
       },
       "n_sessioni": 371,
       "durata_media_minuti": 18.9,
@@ -11147,11 +11143,11 @@
       "lon": 11.090941
     },
     "IT*TSL*EA4TANN": {
-      "n_osservazioni": 5714,
+      "n_osservazioni": 5737,
       "profilo_orario": [
         {
           "ora": 0,
-          "quota_charging": 3.5
+          "quota_charging": 3.4
         },
         {
           "ora": 1,
@@ -11183,15 +11179,15 @@
         },
         {
           "ora": 8,
-          "quota_charging": 38.2
+          "quota_charging": 37.3
         },
         {
           "ora": 9,
-          "quota_charging": 33.8
+          "quota_charging": 33.4
         },
         {
           "ora": 10,
-          "quota_charging": 24.8
+          "quota_charging": 24.6
         },
         {
           "ora": 11,
@@ -11223,7 +11219,7 @@
         },
         {
           "ora": 18,
-          "quota_charging": 17.7
+          "quota_charging": 17.2
         },
         {
           "ora": 19,
@@ -11248,7 +11244,7 @@
       ],
       "giorno_settimana_piu_usato": {
         "giorno": "domenica",
-        "quota_charging": 28.0
+        "quota_charging": 27.7
       },
       "n_sessioni": 337,
       "durata_media_minuti": 19.9,
@@ -11271,11 +11267,11 @@
       "lon": 11.090941
     },
     "IT*TSL*EA4UB06": {
-      "n_osservazioni": 5714,
+      "n_osservazioni": 5737,
       "profilo_orario": [
         {
           "ora": 0,
-          "quota_charging": 11.8
+          "quota_charging": 11.7
         },
         {
           "ora": 1,
@@ -11307,15 +11303,15 @@
         },
         {
           "ora": 8,
-          "quota_charging": 29.1
+          "quota_charging": 28.4
         },
         {
           "ora": 9,
-          "quota_charging": 32.6
+          "quota_charging": 32.2
         },
         {
           "ora": 10,
-          "quota_charging": 32.0
+          "quota_charging": 31.6
         },
         {
           "ora": 11,
@@ -11347,7 +11343,7 @@
         },
         {
           "ora": 18,
-          "quota_charging": 13.5
+          "quota_charging": 13.1
         },
         {
           "ora": 19,
@@ -11372,7 +11368,7 @@
       ],
       "giorno_settimana_piu_usato": {
         "giorno": "sabato",
-        "quota_charging": 26.2
+        "quota_charging": 25.8
       },
       "n_sessioni": 362,
       "durata_media_minuti": 19.7,
@@ -11395,11 +11391,11 @@
       "lon": 11.090941
     },
     "IT*TSL*EA4UBEZ": {
-      "n_osservazioni": 5714,
+      "n_osservazioni": 5737,
       "profilo_orario": [
         {
           "ora": 0,
-          "quota_charging": 4.9
+          "quota_charging": 4.8
         },
         {
           "ora": 1,
@@ -11431,15 +11427,15 @@
         },
         {
           "ora": 8,
-          "quota_charging": 28.6
+          "quota_charging": 28.0
         },
         {
           "ora": 9,
-          "quota_charging": 31.4
+          "quota_charging": 31.1
         },
         {
           "ora": 10,
-          "quota_charging": 26.9
+          "quota_charging": 26.6
         },
         {
           "ora": 11,
@@ -11471,11 +11467,11 @@
         },
         {
           "ora": 18,
-          "quota_charging": 17.4
+          "quota_charging": 16.9
         },
         {
           "ora": 19,
-          "quota_charging": 27.5
+          "quota_charging": 27.4
         },
         {
           "ora": 20,
@@ -11496,7 +11492,7 @@
       ],
       "giorno_settimana_piu_usato": {
         "giorno": "domenica",
-        "quota_charging": 30.6
+        "quota_charging": 30.2
       },
       "n_sessioni": 411,
       "durata_media_minuti": 19.1,
@@ -11519,11 +11515,11 @@
       "lon": 11.090941
     },
     "IT*TSL*EA6H0AV": {
-      "n_osservazioni": 5714,
+      "n_osservazioni": 5737,
       "profilo_orario": [
         {
           "ora": 0,
-          "quota_charging": 13.2
+          "quota_charging": 13.1
         },
         {
           "ora": 1,
@@ -11555,15 +11551,15 @@
         },
         {
           "ora": 8,
-          "quota_charging": 25.9
+          "quota_charging": 25.3
         },
         {
           "ora": 9,
-          "quota_charging": 34.4
+          "quota_charging": 34.0
         },
         {
           "ora": 10,
-          "quota_charging": 26.5
+          "quota_charging": 26.3
         },
         {
           "ora": 11,
@@ -11595,11 +11591,11 @@
         },
         {
           "ora": 18,
-          "quota_charging": 23.5
+          "quota_charging": 22.8
         },
         {
           "ora": 19,
-          "quota_charging": 26.1
+          "quota_charging": 26.0
         },
         {
           "ora": 20,
@@ -11620,7 +11616,7 @@
       ],
       "giorno_settimana_piu_usato": {
         "giorno": "domenica",
-        "quota_charging": 30.7
+        "quota_charging": 30.3
       },
       "n_sessioni": 384,
       "durata_media_minuti": 19.7,
@@ -11643,7 +11639,7 @@
       "lon": 11.090941
     },
     "IT*TSL*EA6J63Q": {
-      "n_osservazioni": 5714,
+      "n_osservazioni": 5737,
       "profilo_orario": [
         {
           "ora": 0,
@@ -11679,15 +11675,15 @@
         },
         {
           "ora": 8,
-          "quota_charging": 40.0
+          "quota_charging": 39.1
         },
         {
           "ora": 9,
-          "quota_charging": 32.0
+          "quota_charging": 31.7
         },
         {
           "ora": 10,
-          "quota_charging": 25.5
+          "quota_charging": 25.3
         },
         {
           "ora": 11,
@@ -11719,7 +11715,7 @@
         },
         {
           "ora": 18,
-          "quota_charging": 21.5
+          "quota_charging": 20.9
         },
         {
           "ora": 19,
@@ -11744,7 +11740,7 @@
       ],
       "giorno_settimana_piu_usato": {
         "giorno": "domenica",
-        "quota_charging": 28.7
+        "quota_charging": 28.3
       },
       "n_sessioni": 343,
       "durata_media_minuti": 21.1,
@@ -11767,11 +11763,11 @@
       "lon": 11.090941
     },
     "IT*TSL*EA6M1PM": {
-      "n_osservazioni": 5714,
+      "n_osservazioni": 5737,
       "profilo_orario": [
         {
           "ora": 0,
-          "quota_charging": 4.9
+          "quota_charging": 4.8
         },
         {
           "ora": 1,
@@ -11803,15 +11799,15 @@
         },
         {
           "ora": 8,
-          "quota_charging": 29.1
+          "quota_charging": 28.4
         },
         {
           "ora": 9,
-          "quota_charging": 33.8
+          "quota_charging": 33.4
         },
         {
           "ora": 10,
-          "quota_charging": 28.2
+          "quota_charging": 27.9
         },
         {
           "ora": 11,
@@ -11843,11 +11839,11 @@
         },
         {
           "ora": 18,
-          "quota_charging": 17.0
+          "quota_charging": 16.6
         },
         {
           "ora": 19,
-          "quota_charging": 13.6
+          "quota_charging": 13.5
         },
         {
           "ora": 20,
@@ -11891,11 +11887,11 @@
       "lon": 11.090941
     },
     "ITGESE797904073": {
-      "n_osservazioni": 5714,
+      "n_osservazioni": 5737,
       "profilo_orario": [
         {
           "ora": 0,
-          "quota_charging": 15.3
+          "quota_charging": 15.2
         },
         {
           "ora": 1,
@@ -11927,15 +11923,15 @@
         },
         {
           "ora": 8,
-          "quota_charging": 3.2
+          "quota_charging": 3.1
         },
         {
           "ora": 9,
-          "quota_charging": 7.2
+          "quota_charging": 7.1
         },
         {
           "ora": 10,
-          "quota_charging": 1.4
+          "quota_charging": 1.3
         },
         {
           "ora": 11,
@@ -11967,11 +11963,11 @@
         },
         {
           "ora": 18,
-          "quota_charging": 19.3
+          "quota_charging": 18.8
         },
         {
           "ora": 19,
-          "quota_charging": 13.6
+          "quota_charging": 13.5
         },
         {
           "ora": 20,
@@ -11992,7 +11988,7 @@
       ],
       "giorno_settimana_piu_usato": {
         "giorno": "domenica",
-        "quota_charging": 18.0
+        "quota_charging": 17.8
       },
       "n_sessioni": 176,
       "durata_media_minuti": 33.1,
@@ -12002,12 +11998,12 @@
       },
       "ultimo_uso": "2026-11-28T10:15:30+00:00",
       "energia_totale_kwh_stimata": 1540.57,
-      "energia_oggi_kwh": 5.66,
+      "energia_oggi_kwh": null,
       "veicoli_serviti": {
-        "ultima_ora": 1,
+        "ultima_ora": 0,
         "ultime_24h": 1,
         "ultimi_7_giorni": 2,
-        "ultimi_30_giorni": 40
+        "ultimi_30_giorni": 38
       },
       "indirizzo": "Via Ponte Alto",
       "cpo": "Go Electric Stations SRLS",
@@ -12015,7 +12011,7 @@
       "lon": 11.148556
     },
     "ITGESE800369566": {
-      "n_osservazioni": 5714,
+      "n_osservazioni": 5737,
       "profilo_orario": [
         {
           "ora": 0,
@@ -12051,15 +12047,15 @@
         },
         {
           "ora": 8,
-          "quota_charging": 5.0
+          "quota_charging": 4.9
         },
         {
           "ora": 9,
-          "quota_charging": 9.3
+          "quota_charging": 9.2
         },
         {
           "ora": 10,
-          "quota_charging": 4.1
+          "quota_charging": 4.0
         },
         {
           "ora": 11,
@@ -12091,11 +12087,11 @@
         },
         {
           "ora": 18,
-          "quota_charging": 7.4
+          "quota_charging": 7.2
         },
         {
           "ora": 19,
-          "quota_charging": 11.9
+          "quota_charging": 11.8
         },
         {
           "ora": 20,
@@ -12139,11 +12135,11 @@
       "lon": 11.126621
     },
     "ITGESE800370391": {
-      "n_osservazioni": 5714,
+      "n_osservazioni": 5737,
       "profilo_orario": [
         {
           "ora": 0,
-          "quota_charging": 20.8
+          "quota_charging": 20.7
         },
         {
           "ora": 1,
@@ -12175,11 +12171,11 @@
         },
         {
           "ora": 8,
-          "quota_charging": 16.8
+          "quota_charging": 16.4
         },
         {
           "ora": 9,
-          "quota_charging": 15.0
+          "quota_charging": 14.8
         },
         {
           "ora": 10,
@@ -12215,7 +12211,7 @@
         },
         {
           "ora": 18,
-          "quota_charging": 16.4
+          "quota_charging": 15.9
         },
         {
           "ora": 19,
@@ -12240,7 +12236,7 @@
       ],
       "giorno_settimana_piu_usato": {
         "giorno": "sabato",
-        "quota_charging": 21.3
+        "quota_charging": 21.1
       },
       "n_sessioni": 143,
       "durata_media_minuti": 36.9,
@@ -12263,7 +12259,7 @@
       "lon": 11.12666
     },
     "ITGESE833251627": {
-      "n_osservazioni": 5714,
+      "n_osservazioni": 5737,
       "profilo_orario": [
         {
           "ora": 0,
@@ -12387,7 +12383,7 @@
       "lon": 11.091643
     },
     "ITGESE833251628": {
-      "n_osservazioni": 5714,
+      "n_osservazioni": 5737,
       "profilo_orario": [
         {
           "ora": 0,
@@ -12505,11 +12501,11 @@
       "lon": 11.091643
     },
     "ITGESE868971885": {
-      "n_osservazioni": 5714,
+      "n_osservazioni": 5737,
       "profilo_orario": [
         {
           "ora": 0,
-          "quota_charging": 6.9
+          "quota_charging": 7.6
         },
         {
           "ora": 1,
@@ -12541,15 +12537,15 @@
         },
         {
           "ora": 8,
-          "quota_charging": 45.5
+          "quota_charging": 46.7
         },
         {
           "ora": 9,
-          "quota_charging": 45.5
+          "quota_charging": 46.2
         },
         {
           "ora": 10,
-          "quota_charging": 28.2
+          "quota_charging": 27.9
         },
         {
           "ora": 11,
@@ -12581,11 +12577,11 @@
         },
         {
           "ora": 18,
-          "quota_charging": 11.3
+          "quota_charging": 13.8
         },
         {
           "ora": 19,
-          "quota_charging": 6.1
+          "quota_charging": 6.4
         },
         {
           "ora": 20,
@@ -12608,25 +12604,29 @@
         "giorno": "lunedì",
         "quota_charging": 31.4
       },
-      "n_sessioni": 203,
-      "durata_media_minuti": 38.2,
+      "n_sessioni": 205,
+      "durata_media_minuti": 38.3,
       "giorno_record": {
         "data": "2026-08-24",
         "minuti_ricarica_totali": 316.8
       },
-      "ultimo_uso": "2026-11-27T18:54:50+00:00",
-      "energia_totale_kwh_stimata": 3018.94,
-      "energia_oggi_kwh": null,
+      "ultimo_uso": "2026-11-29T09:24:11+00:00",
+      "energia_totale_kwh_stimata": 3044.51,
+      "energia_oggi_kwh": 0.0,
       "veicoli_serviti": {
         "ultima_ora": 0,
-        "ultime_24h": 1,
-        "ultimi_7_giorni": 8,
-        "ultimi_30_giorni": 31
+        "ultime_24h": 2,
+        "ultimi_7_giorni": 9,
+        "ultimi_30_giorni": 33
       },
       "indirizzo": "Via Ezio Maccani",
       "cpo": "Go Electric Stations SRLS",
       "lat": 46.091292,
-      "lon": 11.108302
+      "lon": 11.108302,
+      "sessione_in_corso": {
+        "da": "2026-11-29T08:27:55+00:00",
+        "minuti_finora": 56.3
+      }
     }
   }
 }
