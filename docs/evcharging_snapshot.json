@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-11-29T08:43:15+00:00",
+  "generated_at": "2026-11-29T08:48:23+00:00",
   "stats": {
     "total": 213,
     "active": 188,
     "inactive": 25,
-    "charging": 9
+    "charging": 11
   },
   "points": [
     {
@@ -732,7 +732,7 @@
     {
       "id_evse": "IT*PLN*EE006443*1",
       "stato": "Attivo",
-      "stato_raw": "AVAILABLE",
+      "stato_raw": "CHARGING",
       "real_time": true,
       "usage_observable": true,
       "cpo": "BEC",
@@ -3848,7 +3848,7 @@
     {
       "id_evse": "IT*PLN*EE000256*2",
       "stato": "Attivo",
-      "stato_raw": "AVAILABLE",
+      "stato_raw": "CHARGING",
       "real_time": true,
       "usage_observable": true,
       "cpo": "BEC",
