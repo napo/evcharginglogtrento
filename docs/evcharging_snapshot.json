@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T07:36:22+00:00",
+  "generated_at": "2026-11-30T07:41:31+00:00",
   "stats": {
     "total": 213,
     "active": 186,
@@ -390,7 +390,7 @@
     {
       "id_evse": "IT*ATE*E00273*1",
       "stato": "Attivo",
-      "stato_raw": "CHARGING",
+      "stato_raw": "AVAILABLE",
       "real_time": true,
       "usage_observable": true,
       "cpo": "Atlante S.r.l",
@@ -409,7 +409,7 @@
     {
       "id_evse": "IT*ELC*EXCGE",
       "stato": "Attivo",
-      "stato_raw": "AVAILABLE",
+      "stato_raw": "CHARGING",
       "real_time": true,
       "usage_observable": true,
       "cpo": "Electra Italia s.r.l.",
