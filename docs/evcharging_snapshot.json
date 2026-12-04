@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-04T08:10:07+00:00",
+  "generated_at": "2026-12-04T08:15:15+00:00",
   "stats": {
     "total": 213,
-    "active": 188,
-    "inactive": 25,
+    "active": 187,
+    "inactive": 26,
     "charging": 10
   },
   "points": [
@@ -902,8 +902,8 @@
     },
     {
       "id_evse": "IT*PLN*EH000114*2",
-      "stato": "Attivo",
-      "stato_raw": "AVAILABLE",
+      "stato": "Non Attivo",
+      "stato_raw": "OUTOFORDER",
       "real_time": true,
       "usage_observable": true,
       "cpo": "BEC",
