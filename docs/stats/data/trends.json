@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-03T00:56:48.262932+00:00",
+  "generated_at": "2026-12-04T03:30:02.985415+00:00",
   "label": "Trento città",
   "n_colonnine_usage_observable": 100,
-  "days_collected": 121,
+  "days_collected": 122,
   "andamento_giornaliero": {
     "available": true,
     "kind": "andamento_giornaliero",
-    "days_collected": 121,
+    "days_collected": 122,
     "points": [
       {
         "date": "2026-08-04",
@@ -733,13 +733,19 @@
         "share_active": 74.8,
         "share_charging": 9.1,
         "n_snapshots": 10
+      },
+      {
+        "date": "2026-12-03",
+        "share_active": 75.1,
+        "share_charging": 13.9,
+        "n_snapshots": 12
       }
     ]
   },
   "profilo_settimanale": {
     "available": true,
     "kind": "profilo_settimanale",
-    "days_collected": 121,
+    "days_collected": 122,
     "weekday_labels": [
       "Lun",
       "Mar",
@@ -839,7 +845,7 @@
         81.8,
         77.8,
         75.8,
-        78.6,
+        77.9,
         74.6,
         78.5,
         75.5,
@@ -1121,7 +1127,7 @@
   "profilo_mensile": {
     "available": true,
     "kind": "profilo_mensile",
-    "days_collected": 121,
+    "days_collected": 122,
     "points": [
       {
         "month": "2026-08",
@@ -1149,16 +1155,16 @@
       },
       {
         "month": "2026-12",
-        "share_active": 74.4,
-        "share_charging": 8.8,
-        "n_days": 2
+        "share_active": 74.7,
+        "share_charging": 10.9,
+        "n_days": 3
       }
     ]
   },
   "andamento_conteggio_giornaliero": {
     "available": true,
     "kind": "andamento_conteggio_giornaliero",
-    "days_collected": 121,
+    "days_collected": 122,
     "points": [
       {
         "date": "2026-08-04",
@@ -1885,13 +1891,19 @@
         "n_attive": 173,
         "n_non_attive": 28,
         "n_totale": 201
+      },
+      {
+        "date": "2026-12-03",
+        "n_attive": 175,
+        "n_non_attive": 26,
+        "n_totale": 201
       }
     ]
   },
   "colonnine_monitorabili_giornaliero": {
     "available": true,
     "kind": "colonnine_monitorabili_giornaliero",
-    "days_collected": 121,
+    "days_collected": 122,
     "points": [
       {
         "date": "2026-08-04",
@@ -2375,6 +2387,10 @@
       },
       {
         "date": "2026-12-02",
+        "n_monitorabili": 100
+      },
+      {
+        "date": "2026-12-03",
         "n_monitorabili": 100
       }
     ]
