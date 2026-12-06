@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T13:29:23+00:00",
+  "generated_at": "2026-12-06T13:34:31+00:00",
   "stats": {
     "total": 213,
     "active": 187,
@@ -770,7 +770,7 @@
     {
       "id_evse": "IT*PLN*EE006452*1",
       "stato": "Attivo",
-      "stato_raw": "AVAILABLE",
+      "stato_raw": "CHARGING",
       "real_time": true,
       "usage_observable": true,
       "cpo": "BEC",
@@ -827,7 +827,7 @@
     {
       "id_evse": "IT*PLN*EE008040*1",
       "stato": "Attivo",
-      "stato_raw": "CHARGING",
+      "stato_raw": "AVAILABLE",
       "real_time": true,
       "usage_observable": true,
       "cpo": "BEC",
