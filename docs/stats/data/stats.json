@@ -7,7 +7,7 @@
     "inactive": 25,
     "charging": 4,
     "share_active": 85.6,
-    "generated_at": "2026-12-07T03:09:34+00:00",
+    "generated_at": "2026-12-08T05:03:55+00:00",
     "raccolta_dati_dal": "2026-08-04T20:41:09+00:00"
   },
   "a22": {
@@ -108,8 +108,8 @@
     {
       "name": "Go Electric Stations SRLS",
       "count": 6,
-      "active": 4,
-      "active_known": 4,
+      "active": 5,
+      "active_known": 5,
       "active_unknown": 0,
       "by_power": {
         "lenta": 3,
