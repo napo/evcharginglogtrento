@@ -1,13 +1,13 @@
 {
   "summary": {
     "total": 201,
-    "active": 173,
-    "active_known": 74,
+    "active": 172,
+    "active_known": 73,
     "active_unknown": 99,
-    "inactive": 26,
-    "charging": 2,
-    "share_active": 86.1,
-    "generated_at": "2026-12-09T03:08:35+00:00",
+    "inactive": 25,
+    "charging": 4,
+    "share_active": 85.6,
+    "generated_at": "2026-12-10T07:35:45+00:00",
     "raccolta_dati_dal": "2026-08-04T20:41:09+00:00"
   },
   "a22": {
@@ -108,8 +108,8 @@
     {
       "name": "Go Electric Stations SRLS",
       "count": 6,
-      "active": 5,
-      "active_known": 5,
+      "active": 6,
+      "active_known": 6,
       "active_unknown": 0,
       "by_power": {
         "lenta": 3,

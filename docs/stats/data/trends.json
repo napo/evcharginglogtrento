@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-09T15:21:01.484957+00:00",
+  "generated_at": "2026-12-10T17:10:30.425747+00:00",
   "label": "Trento città",
   "n_colonnine_usage_observable": 100,
-  "days_collected": 128,
+  "days_collected": 129,
   "andamento_giornaliero": {
     "available": true,
     "kind": "andamento_giornaliero",
-    "days_collected": 128,
+    "days_collected": 129,
     "points": [
       {
         "date": "2026-08-04",
@@ -772,16 +772,22 @@
       },
       {
         "date": "2026-12-09",
-        "share_active": 77.5,
-        "share_charging": 2.0,
-        "n_snapshots": 4
+        "share_active": 78.1,
+        "share_charging": 12.4,
+        "n_snapshots": 16
+      },
+      {
+        "date": "2026-12-10",
+        "share_active": 77.0,
+        "share_charging": 5.8,
+        "n_snapshots": 10
       }
     ]
   },
   "profilo_settimanale": {
     "available": true,
     "kind": "profilo_settimanale",
-    "days_collected": 128,
+    "days_collected": 129,
     "weekday_labels": [
       "Lun",
       "Mar",
@@ -861,7 +867,7 @@
         77.3,
         73.5,
         81.5,
-        76.9,
+        77.2,
         78.4,
         68.5,
         76.7,
@@ -877,8 +883,8 @@
         75.4,
         73.1,
         71.0,
-        80.4,
-        81.8,
+        79.9,
+        80.7,
         77.8,
         75.8,
         77.9,
@@ -1045,8 +1051,8 @@
         11.8,
         12.4,
         14.0,
-        14.3,
-        12.7,
+        14.5,
+        13.0,
         10.6,
         10.3,
         10.3,
@@ -1061,8 +1067,8 @@
         5.4,
         4.8,
         5.4,
-        9.5,
-        16.4,
+        8.8,
+        14.1,
         16.5,
         17.3,
         13.7,
@@ -1163,7 +1169,7 @@
   "profilo_mensile": {
     "available": true,
     "kind": "profilo_mensile",
-    "days_collected": 128,
+    "days_collected": 129,
     "points": [
       {
         "month": "2026-08",
@@ -1191,16 +1197,16 @@
       },
       {
         "month": "2026-12",
-        "share_active": 76.0,
-        "share_charging": 10.9,
-        "n_days": 9
+        "share_active": 76.3,
+        "share_charging": 11.0,
+        "n_days": 10
       }
     ]
   },
   "andamento_conteggio_giornaliero": {
     "available": true,
     "kind": "andamento_conteggio_giornaliero",
-    "days_collected": 128,
+    "days_collected": 129,
     "points": [
       {
         "date": "2026-08-04",
@@ -1966,8 +1972,14 @@
       },
       {
         "date": "2026-12-09",
-        "n_attive": 175,
-        "n_non_attive": 26,
+        "n_attive": 178,
+        "n_non_attive": 23,
+        "n_totale": 201
+      },
+      {
+        "date": "2026-12-10",
+        "n_attive": 176,
+        "n_non_attive": 25,
         "n_totale": 201
       }
     ]
@@ -1975,7 +1987,7 @@
   "colonnine_monitorabili_giornaliero": {
     "available": true,
     "kind": "colonnine_monitorabili_giornaliero",
-    "days_collected": 128,
+    "days_collected": 129,
     "points": [
       {
         "date": "2026-08-04",
@@ -2487,6 +2499,10 @@
       },
       {
         "date": "2026-12-09",
+        "n_monitorabili": 100
+      },
+      {
+        "date": "2026-12-10",
         "n_monitorabili": 100
       }
     ]
