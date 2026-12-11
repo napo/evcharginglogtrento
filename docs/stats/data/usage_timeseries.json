@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T17:10:44.413167+00:00",
+  "generated_at": "2026-12-11T18:35:17.022451+00:00",
   "soglia_metri_poi": 300,
   "nota": "Una riga per colonnina monitorabile e giorno. energia/durata coprono solo le sessioni chiuse quel giorno (stessa stima per difetto di stations_usage.json); ore_charging segna invece qualunque ora con almeno una rilevazione in carica, inclusa un'eventuale sessione ancora in corso.",
   "rows": [
@@ -22465,9 +22465,9 @@
       "poi_categorie": [
         "supermercati"
       ],
-      "n_sessioni": 0,
-      "kwh_stimato": 0.0,
-      "durata_totale_minuti": 0.0,
+      "n_sessioni": 1,
+      "kwh_stimato": 18.74,
+      "durata_totale_minuti": 51.1,
       "ore_charging": [
         0,
         0,
@@ -22492,7 +22492,7 @@
         0,
         0,
         0,
-        0
+        1
       ]
     },
     {
@@ -24365,6 +24365,45 @@
         0,
         0,
         0
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "id_evse": "IT*ENX*E20XM32T7KK3AR00101*1",
+      "cpo": "ENEL X WAY ITALIA SRL",
+      "fascia_potenza": "rapida",
+      "poi_categorie": [
+        "supermercati",
+        "banche"
+      ],
+      "n_sessioni": 0,
+      "kwh_stimato": 0.0,
+      "durata_totale_minuti": 0.0,
+      "ore_charging": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
       ]
     },
     {
@@ -27808,9 +27847,9 @@
         "supermercati",
         "banche"
       ],
-      "n_sessioni": 0,
-      "kwh_stimato": 0.0,
-      "durata_totale_minuti": 0.0,
+      "n_sessioni": 1,
+      "kwh_stimato": 20.61,
+      "durata_totale_minuti": 56.2,
       "ore_charging": [
         0,
         0,
@@ -27835,7 +27874,7 @@
         0,
         0,
         0,
-        0
+        1
       ]
     },
     {
@@ -30449,6 +30488,45 @@
         0,
         0,
         0
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "id_evse": "IT*ENX*E20XP22T3KK4AL00176*1",
+      "cpo": "ENEL X WAY ITALIA SRL",
+      "fascia_potenza": "lenta",
+      "poi_categorie": [
+        "banche",
+        "ambulatori"
+      ],
+      "n_sessioni": 0,
+      "kwh_stimato": 0.0,
+      "durata_totale_minuti": 0.0,
+      "ore_charging": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
       ]
     },
     {
@@ -33998,6 +34076,45 @@
         0,
         0,
         0
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "id_evse": "IT*ENX*E20XP22T3KK4AL00176*2",
+      "cpo": "ENEL X WAY ITALIA SRL",
+      "fascia_potenza": "lenta",
+      "poi_categorie": [
+        "banche",
+        "ambulatori"
+      ],
+      "n_sessioni": 0,
+      "kwh_stimato": 0.0,
+      "durata_totale_minuti": 0.0,
+      "ore_charging": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
       ]
     },
     {
@@ -40678,9 +40795,9 @@
         "supermercati",
         "banche"
       ],
-      "n_sessioni": 0,
-      "kwh_stimato": 0.0,
-      "durata_totale_minuti": 0.0,
+      "n_sessioni": 1,
+      "kwh_stimato": 11.22,
+      "durata_totale_minuti": 30.6,
       "ore_charging": [
         0,
         0,
@@ -44216,6 +44333,45 @@
         0,
         0,
         0
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "id_evse": "IT*ENX*E21XP22T3KKJAK00663*2",
+      "cpo": "ENEL X WAY ITALIA SRL",
+      "fascia_potenza": "lenta",
+      "poi_categorie": [
+        "supermercati",
+        "banche"
+      ],
+      "n_sessioni": 0,
+      "kwh_stimato": 0.0,
+      "durata_totale_minuti": 0.0,
+      "ore_charging": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
       ]
     },
     {
@@ -74516,6 +74672,42 @@
       ]
     },
     {
+      "date": "2026-12-10",
+      "id_evse": "IT*PLN*EE000256*2",
+      "cpo": "BEC",
+      "fascia_potenza": "rapida",
+      "poi_categorie": [],
+      "n_sessioni": 0,
+      "kwh_stimato": 0.0,
+      "durata_totale_minuti": 0.0,
+      "ore_charging": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
       "date": "2026-08-05",
       "id_evse": "IT*PLN*EE006443*1",
       "cpo": "BEC",
@@ -78335,6 +78527,45 @@
         0,
         0,
         0
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "id_evse": "IT*PLN*EE006443*1",
+      "cpo": "BEC",
+      "fascia_potenza": "rapida",
+      "poi_categorie": [
+        "banche",
+        "ambulatori"
+      ],
+      "n_sessioni": 0,
+      "kwh_stimato": 0.0,
+      "durata_totale_minuti": 0.0,
+      "ore_charging": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
       ]
     },
     {
@@ -90076,6 +90307,46 @@
       ]
     },
     {
+      "date": "2026-12-10",
+      "id_evse": "IT*PLN*EE007295*1",
+      "cpo": "BEC",
+      "fascia_potenza": "rapida",
+      "poi_categorie": [
+        "supermercati",
+        "banche",
+        "ambulatori"
+      ],
+      "n_sessioni": 1,
+      "kwh_stimato": 9.41,
+      "durata_totale_minuti": 25.5,
+      "ore_charging": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
       "date": "2026-09-12",
       "id_evse": "IT*PLN*EE007295*1",
       "cpo": "BEC",
@@ -90097,46 +90368,6 @@
         0,
         0,
         0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
-      ]
-    },
-    {
-      "date": "2026-12-10",
-      "id_evse": "IT*PLN*EE007295*1",
-      "cpo": "BEC",
-      "fascia_potenza": "rapida",
-      "poi_categorie": [
-        "supermercati",
-        "banche",
-        "ambulatori"
-      ],
-      "n_sessioni": 0,
-      "kwh_stimato": 0.0,
-      "durata_totale_minuti": 0.0,
-      "ore_charging": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1,
         0,
         0,
         0,
@@ -99993,6 +100224,46 @@
         0,
         0,
         0
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "id_evse": "IT*PLN*EE008108*1",
+      "cpo": "BEC",
+      "fascia_potenza": "rapida",
+      "poi_categorie": [
+        "supermercati",
+        "banche",
+        "incroci_primarie"
+      ],
+      "n_sessioni": 0,
+      "kwh_stimato": 0.0,
+      "durata_totale_minuti": 0.0,
+      "ore_charging": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
       ]
     },
     {
@@ -115778,6 +116049,46 @@
         0,
         0,
         0
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "id_evse": "IT*PLN*EH001186*2",
+      "cpo": "Plenitude On The Road S.r.l.",
+      "fascia_potenza": "ultra",
+      "poi_categorie": [
+        "supermercati",
+        "banche",
+        "ambulatori"
+      ],
+      "n_sessioni": 0,
+      "kwh_stimato": 0.0,
+      "durata_totale_minuti": 0.0,
+      "ore_charging": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
       ]
     },
     {
@@ -136184,6 +136495,45 @@
         0,
         0,
         0
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "id_evse": "IT*PLN*EH003152*3",
+      "cpo": "BEC",
+      "fascia_potenza": "rapida",
+      "poi_categorie": [
+        "supermercati",
+        "banche"
+      ],
+      "n_sessioni": 0,
+      "kwh_stimato": 0.0,
+      "durata_totale_minuti": 0.0,
+      "ore_charging": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
       ]
     },
     {
@@ -183279,6 +183629,44 @@
         0,
         0,
         0
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "id_evse": "ITGESE868971885",
+      "cpo": "Go Electric Stations SRLS",
+      "fascia_potenza": "rapida",
+      "poi_categorie": [
+        "banche"
+      ],
+      "n_sessioni": 0,
+      "kwh_stimato": 0.0,
+      "durata_totale_minuti": 0.0,
+      "ore_charging": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
       ]
     }
   ]

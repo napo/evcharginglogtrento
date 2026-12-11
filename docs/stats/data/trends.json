@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T17:10:30.425747+00:00",
+  "generated_at": "2026-12-11T18:34:53.190540+00:00",
   "label": "Trento città",
   "n_colonnine_usage_observable": 100,
   "days_collected": 129,
@@ -778,9 +778,9 @@
       },
       {
         "date": "2026-12-10",
-        "share_active": 77.0,
-        "share_charging": 5.8,
-        "n_snapshots": 10
+        "share_active": 76.8,
+        "share_charging": 6.5,
+        "n_snapshots": 11
       }
     ]
   },
@@ -900,7 +900,7 @@
         75.2,
         76.7,
         75.4,
-        69.7
+        69.9
       ],
       [
         73.1,
@@ -1084,7 +1084,7 @@
         10.2,
         9.0,
         7.2,
-        7.2
+        7.5
       ],
       [
         6.9,
@@ -1197,7 +1197,7 @@
       },
       {
         "month": "2026-12",
-        "share_active": 76.3,
+        "share_active": 76.2,
         "share_charging": 11.0,
         "n_days": 10
       }
@@ -1978,8 +1978,8 @@
       },
       {
         "date": "2026-12-10",
-        "n_attive": 176,
-        "n_non_attive": 25,
+        "n_attive": 174,
+        "n_non_attive": 27,
         "n_totale": 201
       }
     ]

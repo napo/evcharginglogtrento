@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T17:10:52.068312+00:00",
+  "generated_at": "2026-12-11T18:35:27.430161+00:00",
   "days_collected": 129,
   "curiosita": [
     {
@@ -12,7 +12,7 @@
     },
     {
       "titolo": "Città o autostrada?",
-      "testo": "In questo momento il 87.6% delle colonnine di Trento è attivo, contro il 100.0% di quelle rilevate su Area di Servizio Paganella Est e Area di Servizio Paganella Ovest (A22): pubblici diversi, andamenti diversi. È un confronto possibile solo perché la A22 è riconoscibile nei dati (operatore e ID dedicati); colonnine di altre autostrade, con altri gestori, non lo sarebbero allo stesso modo."
+      "testo": "In questo momento il 86.6% delle colonnine di Trento è attivo, contro il 100.0% di quelle rilevate su Area di Servizio Paganella Est e Area di Servizio Paganella Ovest (A22): pubblici diversi, andamenti diversi. È un confronto possibile solo perché la A22 è riconoscibile nei dati (operatore e ID dedicati); colonnine di altre autostrade, con altri gestori, non lo sarebbero allo stesso modo."
     },
     {
       "titolo": "L'ora di punta della ricarica",
@@ -110,7 +110,7 @@
           "id_evse": "IT*PLN*EE006443*1",
           "indirizzo": "Via del Travai",
           "cpo": "BEC",
-          "valore": "28.5% in ricarica",
+          "valore": "28.6% in ricarica",
           "lat": 46.064568,
           "lon": 11.119838,
           "potenza_w": 22144,
@@ -433,7 +433,7 @@
           "id_evse": "IT*ENX*E21BZ1518A*3",
           "indirizzo": "Via Roberto da Sanseverino, 97",
           "cpo": "ENX",
-          "valore": "26.3% in ricarica",
+          "valore": "26.2% in ricarica",
           "lat": 46.058495,
           "lon": 11.114552,
           "potenza_w": 22000,
