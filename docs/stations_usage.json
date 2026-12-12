@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T18:35:07.547281+00:00",
+  "generated_at": "2026-12-12T17:14:04.117097+00:00",
   "nota": "Le durate delle sessioni sono una stima per difetto, vincolata alla cadenza di polling: la ricarica reale può essere iniziata/finita in un punto qualsiasi tra due rilevazioni consecutive. L'energia (kWh) è una stima ulteriore (durata × potenza nominale del connettore), non una lettura reale: probabile sovrastima, specie sulla ricarica rapida DC.",
   "city": {
     "n_osservazioni": 589024,
