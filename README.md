@@ -1,5 +1,7 @@
 # EVChargingLogTrento
 
+[![On GitHub's Eye View](https://img.shields.io/badge/on-GitHub's_Eye_View-39d0ff)](https://johnnythetank.github.io/githubs-eye-view/#layers=trento-ev-chargers)
+
 > **Vuoi la stessa cosa per il tuo comune?** Fai un fork di questo repo: basta
 > cambiare il nome del comune in `docs/config.json` e abilitare le GitHub
 > Pages sulla cartella `docs/` per avere una versione funzionante con dati e
