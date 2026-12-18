@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T08:46:25.095596+00:00",
+  "generated_at": "2026-12-18T08:41:09.749349+00:00",
   "soglia_metri_poi": 300,
   "nota": "Una riga per colonnina monitorabile e giorno. energia/durata coprono solo le sessioni chiuse quel giorno (stessa stima per difetto di stations_usage.json); ore_charging segna invece qualunque ora con almeno una rilevazione in carica, inclusa un'eventuale sessione ancora in corso.",
   "rows": [
